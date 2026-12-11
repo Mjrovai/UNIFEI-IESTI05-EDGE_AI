@@ -1,6 +1,6 @@
 # IESTI05 – Edge AI Engineering (UNIFEI), 2026.2 · Projetos Finais, Parte 2
 
-Projetos finais da Parte 2 (*Generative AI at the Edge*, Arduino UNO Q). Cada pasta traz o README do projeto, o código (`Code/`) e o relatório com as especificações técnicas (`Report/`). Os vídeos estão no YouTube, com o link no README de cada projeto.
+Projetos finais da Parte 2 (*Generative AI at the Edge*, Arduino UNO Q). Cada pasta traz o README do projeto, o código (`Code/`) e o relatório com as especificações técnicas (`Report/`). Os vídeos estão no YouTube, com o link no README de cada projeto. Enunciado do projeto: [Part_2_Project_Assignment_2026.pdf](../Part_2_Project_Assignment_2026.pdf).
 
 | Projeto | Autoria |
 |---|---|
