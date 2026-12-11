@@ -14,4 +14,6 @@ Projetos finais da Parte 2 (*Generative AI at the Edge*, Arduino UNO Q). Cada pa
 | [Verdant](Verdant/) | Melissa Silvano Pereira |
 | [Virtual Garden](Virtual_Garden/) | Mirela Vitória Domiciano |
 
+Todos os vídeos dos projetos finais de 2026.2 (Partes 1 e 2) estão na playlist [Final Projects IESTI05-2026.2](https://www.youtube.com/playlist?list=PLSd8SwFmmilk).
+
 Professor: Marcelo José Rovai.

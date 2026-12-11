@@ -108,7 +108,7 @@
 
 ### Projects 
 - #### Part 1: Fixed Function AI [[Assignment]](00_Curso_Folder/3-Project_Part_1/Part_1_Project_Assignment.pdf)
-  - **2026.2** [[All projects]](00_Curso_Folder/3-Project_Part_1/2026)
+  - **2026.2** [[All projects]](00_Curso_Folder/3-Project_Part_1/2026) [[Playlist]](https://www.youtube.com/playlist?list=PLSd8SwFmmilk)
     - Alfabeto em LIBRAS [[Report]](00_Curso_Folder/3-Project_Part_1/2026/Libras_Alphabet_Recognition/Report/Libras_Alphabet_Recognition_Report.pdf) [[GitHub]](00_Curso_Folder/3-Project_Part_1/2026/Libras_Alphabet_Recognition) [[Video]](https://youtu.be/8E-w_feOhuo)
     - Classificação de Resíduos Sólidos [[Report]](00_Curso_Folder/3-Project_Part_1/2026/Classificacao_Residuos_Solidos/Report/Classificacao_Residuos_Solidos_Report.pdf) [[Slides]](00_Curso_Folder/3-Project_Part_1/2026/Classificacao_Residuos_Solidos/Report/Classificacao_Residuos_Solidos_Slides.pdf) [[GitHub]](00_Curso_Folder/3-Project_Part_1/2026/Classificacao_Residuos_Solidos) [[Video]](https://youtu.be/9BUnxY5PjQE)
     - Pantry Food Detection [[Report]](00_Curso_Folder/3-Project_Part_1/2026/Pantry_Food_Detection/Report/Pantry_Food_Detection_Report.pdf) [[GitHub]](00_Curso_Folder/3-Project_Part_1/2026/Pantry_Food_Detection)
@@ -122,8 +122,8 @@
     - MediTrack [[Report]](00_Curso_Folder/3-Project_Part_1/Meditrack.pdf) [[Video]](https://youtu.be/uq4puh27BG0) [[Demo]](https://youtu.be/z1Gl9Ric4Ug)
     - Detecção e Classificação de Carros e Placas de Trânsito [[Report]](00_Curso_Folder/3-Project_Part_1/Carro.pdf) [[GitHub]](https://github.com/ricardomdcj/IESTI05---Deteccao-e-Classificacao-de-Carros-e-Placas-de-Transito-com-FOMO-e-YOLO) [[Video]](https://youtu.be/LSTc_Py2tmI)
 
-- #### Part 2: GenAI [[Video]](https://youtu.be/s0UFAPf7qrs)
-  - **2026.2** (Arduino UNO Q) [[Assignment]](00_Curso_Folder/3-Project-Part_2/Part_2_Project_Assignment_2026.pdf) [[All projects]](00_Curso_Folder/3-Project-Part_2/2026)
+- #### Part 2: GenAI
+  - **2026.2** (Arduino UNO Q) [[Assignment]](00_Curso_Folder/3-Project-Part_2/Part_2_Project_Assignment_2026.pdf) [[All projects]](00_Curso_Folder/3-Project-Part_2/2026) [[Playlist]](https://www.youtube.com/playlist?list=PLSd8SwFmmilk)
     - Beer Crate Counter [[Report]](00_Curso_Folder/3-Project-Part_2/2026/Beer_Crate_Counter/Report/Beer_Crate_Counter_Report.pdf) [[GitHub]](00_Curso_Folder/3-Project-Part_2/2026/Beer_Crate_Counter) [[Video]](https://youtu.be/FPcrj785vQo)
     - Cold-Chain Guard [[Report]](00_Curso_Folder/3-Project-Part_2/2026/Cold_Chain_Guard/Report/Cold_Chain_Guard_Report.pdf) [[GitHub]](00_Curso_Folder/3-Project-Part_2/2026/Cold_Chain_Guard) [[Video]](https://youtu.be/bh2K1ettkmA)
     - Edge Safety Co-Pilot [[Report]](00_Curso_Folder/3-Project-Part_2/2026/Edge_Safety_CoPilot/Report/Edge_Safety_CoPilot_Report.pdf) [[GitHub]](00_Curso_Folder/3-Project-Part_2/2026/Edge_Safety_CoPilot) [[Video]](https://youtu.be/su9YVwT2Hjs)
@@ -133,7 +133,7 @@
     - Vector Risk Monitor [[Report]](00_Curso_Folder/3-Project-Part_2/2026/Vector_Risk_Monitor/Report/Vector_Risk_Monitor_Report.pdf) [[GitHub]](00_Curso_Folder/3-Project-Part_2/2026/Vector_Risk_Monitor) [[Video]](https://youtu.be/ia_48DRTRzE)
     - Verdant [[Report]](00_Curso_Folder/3-Project-Part_2/2026/Verdant/Report/Verdant_Report.pdf) [[GitHub]](00_Curso_Folder/3-Project-Part_2/2026/Verdant) [[Video]](https://youtu.be/id1gvnt9P9Y)
     - Virtual Garden [[Report]](00_Curso_Folder/3-Project-Part_2/2026/Virtual_Garden/Report/Virtual_Garden_Report.pdf) [[GitHub]](00_Curso_Folder/3-Project-Part_2/2026/Virtual_Garden) [[Video]](https://youtu.be/KKUA9YYVhCI)
-  - **2025.2** (Raspberry Pi) [[Assignment]](00_Curso_Folder/3-Project-Part_2/Part_2_Project_Assignment.pdf)
+  - **2025.2** (Raspberry Pi) [[Assignment]](00_Curso_Folder/3-Project-Part_2/Part_2_Project_Assignment.pdf) [[Video]](https://youtu.be/s0UFAPf7qrs)
     - AI Garden Assistant [[Report]](00_Curso_Folder/3-Project-Part_2/AI_Garden_Assistant.pdf) [[GitHub]](https://github.com/lucianosantos23/ai-garden-assistant) [[Video]](https://youtu.be/MsGX5ijmxpE)
     - Climate Control [[Report]](00_Curso_Folder/3-Project-Part_2/Climate_Control.pdf) [[GitHub]](https://github.com/12FlyBreads/climate-control-slm.git) [[Video]](https://youtu.be/Vh4cx3o_dPU)
     - Lixeira Inteligente [[Report]](00_Curso_Folder/3-Project-Part_2/Lixeira_Inteligente.pdf) [[GitHub]]() [[Video]](https://youtu.be/XI91J7iY-YM)

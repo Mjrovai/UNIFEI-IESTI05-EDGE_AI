@@ -9,4 +9,6 @@ Projetos finais da Parte 1 (*Edge ML*, visão computacional na Raspberry Pi). Ca
 | [Pantry Food Detection](Pantry_Food_Detection/) | Júlio López de Azevedo |
 | [RetinaEdge](RetinaEdge/) | Mirela Vitória Domiciano |
 
+Todos os vídeos dos projetos finais de 2026.2 (Partes 1 e 2) estão na playlist [Final Projects IESTI05-2026.2](https://www.youtube.com/playlist?list=PLSd8SwFmmilk).
+
 Professor: Marcelo José Rovai.
