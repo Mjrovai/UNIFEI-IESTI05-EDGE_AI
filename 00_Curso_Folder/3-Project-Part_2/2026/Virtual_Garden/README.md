@@ -63,7 +63,7 @@ Plantas: Snake plant, Pothos e Jade plant (botão D3 troca a planta). Luz classi
 | Botão 2: marca a rega | D5 (`INPUT_PULLUP`) |
 | LED matrix da placa | mostra a planta selecionada e a gota da rega |
 
-![Esquemático da montagem](esquematico_montagem.png)
+![Esquemático da montagem](Code/docs/esquematico_montagem.png)
 
 Os GPIOs da MCU são de **3,3 V**: alimente os sensores com 3,3 V. Resistores: 220 Ω em série com cada LED e 4,7 kΩ no pull-up de cada DHT22 e no divisor do LDR.
 

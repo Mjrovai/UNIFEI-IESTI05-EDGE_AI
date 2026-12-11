@@ -56,7 +56,7 @@ Guilherme Faria Landim
 | LEDs red, yellow, green + 4K7 Ω resistors | 3   | risk indicator               |
 | Onboard LED matrix                        | —   | status icon                  |
 
-Pin table and wiring: [docs/wiring.md](docs/wiring.md). Full report and technical specifications: `docs/Final_Report.pdf`, `docs/Technical_Specifications.pdf`. Architecture and RPC/API reference: [docs/architecture.md](docs/architecture.md).
+Pin table and wiring: [docs/wiring.md](Code/docs/wiring.md). Full report and technical specifications: [Report/Vector_Risk_Monitor_Report.pdf](Report/Vector_Risk_Monitor_Report.pdf). Architecture and RPC/API reference: [docs/architecture.md](Code/docs/architecture.md).
 
 ## Install
 
