@@ -2,7 +2,7 @@
 >
 > - **Autor:** Gustavo de Oliveira Lopes (projeto individual)
 > - **Professor:** Marcelo José Rovai
-> - **Vídeo (demonstração):** _link do YouTube a incluir_
+> - **Vídeo (demonstração):** https://youtu.be/bh2K1ettkmA
 > - **Relatório e especificações técnicas:** [Report/Cold_Chain_Guard_Report.pdf](Report/Cold_Chain_Guard_Report.pdf)
 > - **Repositório original do aluno:** https://github.com/ogustavolopes/cold-chain-guard
 > - **Código:** pasta [Code/](Code/). Os comandos abaixo devem ser executados a partir dela.

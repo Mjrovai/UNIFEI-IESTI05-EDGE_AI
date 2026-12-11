@@ -2,7 +2,7 @@
 >
 > - **Equipe:** Henrique Souza Santos e Guilherme Faria Landim
 > - **Professor:** Marcelo José Rovai
-> - **Vídeo (apresentação + demonstração):** _link do YouTube a incluir_
+> - **Vídeo (apresentação + demonstração):** https://youtu.be/ia_48DRTRzE
 > - **Relatório e especificações técnicas:** [Report/Vector_Risk_Monitor_Report.pdf](Report/Vector_Risk_Monitor_Report.pdf)
 > - **Repositório original dos alunos:** https://github.com/henriquesouzasantos/IESTI05-Final-Project
 > - **Código:** pasta [Code/](Code/). Os comandos abaixo devem ser executados a partir dela.

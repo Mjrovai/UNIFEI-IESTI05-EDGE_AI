@@ -2,7 +2,7 @@
 >
 > - **Equipe:** Diogo Abreu da Silva, Guilherme Gama, Igor da Silva Dias e Jonny Marcus Santos Militão
 > - **Professor:** Marcelo José Rovai
-> - **Vídeo (demonstração):** _link do YouTube a incluir_
+> - **Vídeo (demonstração):** https://youtu.be/su9YVwT2Hjs
 > - **Relatório e especificações técnicas:** [Report/Edge_Safety_CoPilot_Report.pdf](Report/Edge_Safety_CoPilot_Report.pdf)
 > - **Repositório original do grupo:** https://github.com/guilherm-gama/IESTI05-PJFINAL
 > - **Código:** pasta [Code/](Code/). Os comandos e caminhos abaixo são relativos a ela.

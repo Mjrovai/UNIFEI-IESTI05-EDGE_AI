@@ -2,7 +2,7 @@
 >
 > - **Autor:** Júlio López de Azevedo (projeto individual)
 > - **Professor:** Marcelo José Rovai
-> - **Vídeo (demonstração):** _link do YouTube a incluir_
+> - **Vídeo (demonstração):** https://youtu.be/FPcrj785vQo
 > - **Relatório com especificações técnicas:** [Report/Beer_Crate_Counter_Report.pdf](Report/Beer_Crate_Counter_Report.pdf)
 > - **Projeto público no Edge Impulse:** https://studio.edgeimpulse.com/public/1179857/live
 > - **Modelo treinado (.eim para Linux aarch64):** pasta [Model/](Model/)

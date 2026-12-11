@@ -3,7 +3,7 @@
 > - **Autora:** Mirela Vitória Domiciano (projeto individual)
 > - **Professor:** Marcelo José Rovai
 > - **Vídeo de demonstração (YouTube, publicado pela aluna):** https://www.youtube.com/watch?v=2F0RxusNXNg
-> - **Vídeo curto de apresentação (~1 min):** _link do YouTube a incluir_
+> - **Vídeo curto de apresentação (~1 min):** https://youtu.be/KKUA9YYVhCI
 > - **Relatório e especificações técnicas:** [Report/Virtual_Garden_Report.pdf](Report/Virtual_Garden_Report.pdf)
 > - **Repositório original da aluna:** https://github.com/MirelaDomiciano/virtual_garden
 > - **Código:** pasta [Code/](Code/). Os comandos abaixo devem ser executados a partir dela.

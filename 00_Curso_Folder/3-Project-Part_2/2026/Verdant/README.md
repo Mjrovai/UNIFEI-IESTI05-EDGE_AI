@@ -2,7 +2,7 @@
 >
 > - **Autora:** Melissa Silvano Pereira
 > - **Professor:** Marcelo José Rovai
-> - **Vídeo (demonstração, sem áudio):** _link do YouTube a incluir_
+> - **Vídeo (demonstração, sem áudio):** https://youtu.be/id1gvnt9P9Y
 > - **Relatório e especificações técnicas:** [Report/Verdant_Report.pdf](Report/Verdant_Report.pdf)
 > - **Código:** pasta [Code/](Code/). Os comandos e caminhos abaixo são relativos a ela.
 

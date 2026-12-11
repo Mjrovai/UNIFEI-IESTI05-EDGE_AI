@@ -2,7 +2,7 @@
 >
 > - **Equipe:** Débora Maria Rosa Siqueira e Mel Cabral Fiore Brito
 > - **Professor:** Marcelo José Rovai
-> - **Vídeo (apresentação e demonstração):** _link do YouTube a incluir_
+> - **Vídeo (apresentação e demonstração):** https://youtu.be/8E-w_feOhuo
 > - **Relatório:** [Report/Libras_Alphabet_Recognition_Report.pdf](Report/Libras_Alphabet_Recognition_Report.pdf)
 > - **Repositório original:** https://github.com/melfioree/LibrasAlphabetRecognition
 > - **Código:** pasta [Code/](Code/). Os comandos e caminhos abaixo são relativos a ela.

@@ -2,7 +2,7 @@
 >
 > - **Equipe:** Tobias do Couto Peçanha e Guilherme Henrique Almeida Santos
 > - **Professor:** Marcelo José Rovai
-> - **Vídeo (explicação + demonstração):** _link do YouTube a incluir_
+> - **Vídeo (explicação + demonstração):** https://youtu.be/lXUxS0D_R88
 > - **Relatório e especificações técnicas:** [Report/Smart_Grow_AI_Report.pdf](Report/Smart_Grow_AI_Report.pdf)
 > - **Repositório original dos alunos:** https://github.com/tcp1705/Smart-Grow-AI
 > - **Código:** pasta [Code/](Code/). Os comandos abaixo devem ser executados a partir dela.

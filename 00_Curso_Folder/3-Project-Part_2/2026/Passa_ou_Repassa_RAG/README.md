@@ -2,7 +2,7 @@
 >
 > - **Autora:** Débora Maria Rosa Siqueira (projeto individual)
 > - **Professor:** Marcelo José Rovai
-> - **Vídeo (apresentação + demonstração):** _link do YouTube a incluir_
+> - **Vídeo (apresentação + demonstração):** https://youtu.be/Br2ai84Tw20
 > - **Relatório:** [Report/Passa_ou_Repassa_RAG_Report.pdf](Report/Passa_ou_Repassa_RAG_Report.pdf)
 > - **Repositório original da aluna:** https://github.com/debora-siqueira/passa-ou-repassa-rag
 > - **Código:** pasta [Code/](Code/). Os comandos e caminhos abaixo são relativos a ela.

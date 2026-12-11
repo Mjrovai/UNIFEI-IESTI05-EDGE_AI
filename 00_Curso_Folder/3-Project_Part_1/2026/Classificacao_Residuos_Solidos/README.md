@@ -2,7 +2,7 @@
 >
 > - **Equipe:** Lucas Fioravante Ferreira e Melissa Silvano Pereira
 > - **Professor:** Marcelo José Rovai
-> - **Vídeo (apresentação e demonstração ao vivo):** _link do YouTube a incluir_
+> - **Vídeo (apresentação e demonstração ao vivo):** https://youtu.be/9BUnxY5PjQE
 > - **Relatório e documentação técnica:** [Report/Classificacao_Residuos_Solidos_Report.pdf](Report/Classificacao_Residuos_Solidos_Report.pdf) · [slides](Report/Classificacao_Residuos_Solidos_Slides.pdf)
 > - **Repositório original:** https://github.com/lfioravante/IESTI05_Project_Part1
 > - **Código:** pasta [Code/](Code/). Os comandos e caminhos abaixo são relativos a ela. O notebook de treinamento está em `Code/training/`; o dataset TrashNet não foi incluído.
