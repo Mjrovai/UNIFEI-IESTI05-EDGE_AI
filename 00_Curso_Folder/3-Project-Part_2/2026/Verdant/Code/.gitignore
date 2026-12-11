@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime artefacts (the repo must stay small and deterministic)
+data/telemetry.csv
+data/telemetry.csv.1
+data/decisions.jsonl
+data/metrics.jsonl
+data/sim_telemetry.csv
+data/sim_decisions.jsonl
+data/sim_metrics.jsonl
+
+# Test scratch
+tests/.tmp/
+test_out.txt
+sim_out.txt
+
+# Delivery build
+dist/
+
+# Model weights (never commit a 1 GB GGUF)
+*.gguf
+*.bin
+
+# OS noise
+.DS_Store
+Thumbs.db

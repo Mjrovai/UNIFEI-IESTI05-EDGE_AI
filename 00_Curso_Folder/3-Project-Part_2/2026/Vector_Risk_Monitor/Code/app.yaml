@@ -1,0 +1,6 @@
+name: Vector Risk Monitor
+description: "Dengue vector risk monitor: DHT22 + LDR + water button -> Qwen3.5-0.8B -> LEDs and LED matrix"
+icon: 🦟
+version: "1.0.0"
+ports: [7000]
+bricks: []

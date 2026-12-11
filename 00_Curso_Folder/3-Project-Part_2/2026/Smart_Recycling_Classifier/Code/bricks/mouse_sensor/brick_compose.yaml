@@ -1,0 +1,99 @@
+services:
+  mouse_reader:
+    image: ghcr.io/arduino/app-bricks/python-apps-base:0.12.0
+    restart: unless-stopped
+    user: "0:0"
+    volumes:
+      - /dev/input:/dev/input:ro
+    device_cgroup_rules:
+      - "c 13:* r"
+    entrypoint: ["python3", "-u", "-c"]
+    command:
+      - |
+        import glob, os, select, socket, struct, threading, time
+        EV = struct.Struct("llHHi")
+        SZ = EV.size
+        clients = set()
+        lock = threading.Lock()
+        connected = False
+
+        def broadcast(msg: bytes) -> None:
+            dead = []
+            with lock:
+                for c in clients:
+                    try:
+                        c.sendall(msg)
+                    except OSError:
+                        dead.append(c)
+                for c in dead:
+                    clients.discard(c)
+                    try:
+                        c.close()
+                    except OSError:
+                        pass
+
+        def accept_loop() -> None:
+            srv = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+            srv.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+            srv.bind(("0.0.0.0", 9100))
+            srv.listen(4)
+            print("[Mouse-Brick] Servidor TCP ativo na porta 9100", flush=True)
+            while True:
+                conn, _ = srv.accept()
+                with lock:
+                    clients.add(conn)
+                    state_msg = b"STATUS 1\n" if connected else b"STATUS 0\n"
+                try:
+                    conn.sendall(state_msg)
+                except OSError:
+                    pass
+
+        threading.Thread(target=accept_loop, daemon=True).start()
+
+        fd = None
+        dx = dy = 0
+        while True:
+            if fd is None:
+                matches = sorted(glob.glob("/dev/input/by-id/*-event-mouse"))
+                if not matches:
+                    if connected:
+                        connected = False
+                        broadcast(b"STATUS 0\n")
+                    time.sleep(2.0)
+                    continue
+                try:
+                    fd = os.open(matches[0], os.O_RDONLY | os.O_NONBLOCK)
+                    connected = True
+                    broadcast(b"STATUS 1\n")
+                    print(f"[Mouse-Brick] Dispositivo aberto: {matches[0]}", flush=True)
+                except OSError as exc:
+                    print(f"[Mouse-Brick] Erro ao abrir {matches[0]}: {exc}", flush=True)
+                    time.sleep(2.0)
+                    continue
+            try:
+                r, _, _ = select.select([fd], [], [], 0.2)
+                if not r:
+                    continue
+                data = os.read(fd, SZ * 16)
+                if not data:
+                    continue
+            except OSError:
+                os.close(fd)
+                fd = None
+                connected = False
+                broadcast(b"STATUS 0\n")
+                time.sleep(1.0)
+                continue
+            usable = len(data) - (len(data) % SZ)
+            for off in range(0, usable, SZ):
+                _, _, et, ec, val = EV.unpack_from(data, off)
+                if et == 2:
+                    if ec == 0:
+                        dx += val
+                    elif ec == 1:
+                        dy += val
+                elif et == 0 and ec == 0:
+                    if dx or dy:
+                        broadcast(f"MOVE {dx} {dy}\n".encode("ascii"))
+                        dx = dy = 0
+

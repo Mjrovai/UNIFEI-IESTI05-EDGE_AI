@@ -1,0 +1,49 @@
+[Unit]
+Description=llama.cpp server hosting the Verdant greenhouse SLM
+Documentation=https://github.com/ggml-org/llama.cpp
+After=network.target
+
+[Service]
+Type=simple
+User=arduino
+Group=arduino
+WorkingDirectory=/home/arduino/llama.cpp
+
+# Qwen3.5-0.8B Q8_0 (~0.9 GB) is the model measured in the report. The 2B model
+# also works on the 4 GB board but roughly halves the generation speed
+# (5.6 -> 2.5 tok/s), which makes the control loop feel unresponsive.
+#
+# --reasoning off --reasoning-budget 0 disables the thinking phase, as required
+# by the course. On llama.cpp builds older than the one used in class these two
+# flags do not exist: remove them and the server still works, because the Python
+# client also sets chat_template_kwargs.enable_thinking=false.
+#
+#  -c 2048  context window: the decision prompt is ~150 tokens and the chat
+#           prompt stays under ~600, so 2048 is generous and keeps KV cache small
+#  -t 3     three of the four Cortex-A53 cores for generation, leaving one for
+#           Debian, the Bridge router and this Python app
+#  -np 1    a single slot: concurrent requests would queue and time out, so the
+#           Python side serialises calls instead
+ExecStart=/home/arduino/llama.cpp/build/bin/llama-server \
+    -m /home/arduino/models/Qwen3.5-0.8B-Q8_0.gguf \
+    --host 127.0.0.1 \
+    --port 8080 \
+    -c 2048 \
+    -t 3 \
+    -np 1 \
+    --reasoning off \
+    --reasoning-budget 0
+
+Restart=always
+RestartSec=5
+# Keep the model resident and give it room for mmap without swapping the board.
+Environment=LLAMA_ARG_NO_MMAP=0
+Nice=-5
+OOMScoreAdjust=-500
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=llama-server
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,4 @@
+id: mouse_sensor
+name: Optical Mouse Sensor
+description: Sidecar container providing read-only evdev access to USB optical mice over local TCP
+

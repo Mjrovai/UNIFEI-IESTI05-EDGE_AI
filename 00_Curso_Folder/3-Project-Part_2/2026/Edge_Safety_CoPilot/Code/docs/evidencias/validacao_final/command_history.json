@@ -1,0 +1,3950 @@
+[
+  {
+    "timestamp": "2026-12-10T14:14:02+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 102,
+    "distance_cm": 68.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:14:02+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 102,
+    "distance_cm": 68.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:15:14+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": 7.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:15:14+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": 7.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:15:15+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 57.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:15:15+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 57.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:42+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:42+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:43+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 73.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:43+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 73.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 8.5,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 8.5,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 57.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 57.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:46+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 28.8,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:46+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 57.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:47+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 28.8,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:50+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 45.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:51+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 17.0,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:52+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 14.5,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:52+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 14.5,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:55+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 31.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:17:55+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 31.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:20:37+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:20:37+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:20:37+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 72.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:20:37+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 72.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:20:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:20:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:20:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 72.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:20:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 72.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:38+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:38+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:38+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 113,
+    "distance_cm": 73.0,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:39+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 113,
+    "distance_cm": 73.0,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 14.8,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 14.8,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:46+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 68.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:46+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 68.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:46+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:46+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:47+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 78.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:21:47+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 78.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:33+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:33+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:33+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 67.4,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:34+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 67.4,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:49+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:49+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:50+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 62.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:50+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 62.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:51+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:51+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:51+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 66.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:51+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 66.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:53+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 20.8,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:24:54+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 60.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:25:43+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:25:43+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:25:43+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 66.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:25:43+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 66.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:25:53+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:25:53+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:25:54+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 72.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:25:54+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 72.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 8.3,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 8.3,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 67.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 67.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:27+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 21.4,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:30+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 55.0,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:33+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 18.6,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:35+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 10.3,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:35+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 10.3,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:36+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 31.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:36+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 31.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:41+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 29.1,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 14.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 14.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 18.7,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 18.7,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:47+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 37.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:26:58+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 28.5,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:00+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 13.3,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:00+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 13.3,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:01+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 15.1,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:01+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 15.1,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:02+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 30.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:03+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 28.6,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:05+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 31.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:29+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:29+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:30+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 73.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:30+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 73.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:32+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:32+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:32+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 71.0,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:27:32+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 71.0,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:04+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:04+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:04+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 39.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:04+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 39.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:06+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 29.6,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:06+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 12.4,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:06+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 12.4,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:08+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 15.4,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:08+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 15.4,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:09+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 31.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:12+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 26.9,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:13+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 34.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:15+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 22.0,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:15+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 35.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:17+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 21.1,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:20+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 40.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:35+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 29.8,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:36+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 30.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:37+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 28.8,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:43+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 32.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:43+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 28.8,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 8.9,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 8.9,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 20.5,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 20.5,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:46+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 37.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:47+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 7.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:47+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 7.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:47+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 54.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:47+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 54.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:47+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 3.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:47+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 3.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:48+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 55.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:48+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 55.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:48+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 3.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:48+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 3.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:54+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 52.0,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:29:54+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 52.0,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:06+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 8.8,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:06+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 8.8,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:06+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 59.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:06+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 59.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:07+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 12.4,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:07+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 12.4,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:08+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 67.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:08+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 67.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:09+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 6.2,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:09+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 6.2,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:09+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 58.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:09+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 58.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:10+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 20.5,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:10+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 7.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:10+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 7.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:11+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 58.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:11+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 58.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:12+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 18.9,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:12+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 7.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:12+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 7.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:12+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 68.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:12+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 68.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:17+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:17+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:17+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 61.4,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:17+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 61.4,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:18+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:18+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:19+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 59.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:19+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 59.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 64.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:45+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 64.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:49+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 7.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:49+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 7.1,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:49+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 55.4,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:49+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 55.4,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:51+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:51+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:52+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 369.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:52+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 369.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:52+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:52+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:53+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 15.4,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:53+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 15.4,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:30:53+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 32.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:07+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:07+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:16+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 60.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:16+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 60.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:20+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:20+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 124.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 124.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:26+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 71.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:26+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 71.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:30+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:30+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:31+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 79.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:31+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 79.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:31+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:31+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:33+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 72.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:33+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 72.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:35+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:35+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:35+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 16.6,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:35+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 16.6,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:37+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 78.0,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:38+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:38+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:39+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 79.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:39+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 79.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:40+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 21.1,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:41+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:41+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:42+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 74.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:42+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 74.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:43+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:43+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 75.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:44+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 75.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:54+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:54+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:54+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 70.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:54+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 70.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:55+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:55+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:55+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 67.4,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:55+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 67.4,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:57+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:57+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:58+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 68.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:58+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 68.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:59+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:59+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:59+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 68.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:31:59+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 68.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:01+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:01+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:03+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 68.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:03+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 68.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:05+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:05+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:06+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 41.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:06+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 41.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:08+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:08+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:12+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 132.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:12+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 132.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:15+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:15+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:20+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 149.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:20+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 149.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:22+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 15.4,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:22+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 87.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:25+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:25+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:55+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 130.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:55+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 130.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:58+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:32:58+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:04+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 15.9,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:04+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 15.9,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:04+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 68.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:05+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 22.3,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:05+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 10.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:05+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 10.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:09+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 79.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:09+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 79.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:10+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:10+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 211.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 211.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:33:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:35:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 58.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:35:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 112,
+    "distance_cm": 58.5,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:35:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:35:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:36:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 107.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:36:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 107.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:36:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:36:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:37:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 56.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:37:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 56.2,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:37:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:37:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:39:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 115.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:39:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 110,
+    "distance_cm": 115.8,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:39:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:39:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:40:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 206.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:40:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 109,
+    "distance_cm": 206.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:40:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:40:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:41:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 133.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:41:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 133.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:41:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:41:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:42:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": 63.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:42:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 106,
+    "distance_cm": 63.3,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:42:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:42:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:43:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 360.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:43:23+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 360.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:43:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:43:24+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:01+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": 87.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:01+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": 87.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:02+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:02+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:04+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": 76.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:04+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": 76.6,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:04+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:05+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:05+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": 61.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:06+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": 61.9,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:10+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": 10.6,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:10+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": 10.6,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:12+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": 44.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:12+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": 44.1,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:21+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:21+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": -1.0,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:27+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "warning"
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 20.7,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:27+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 108,
+    "distance_cm": 20.7,
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:27+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "critical"
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": 5.4,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:27+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": true
+    },
+    "result_ok": true,
+    "gas_index": 104,
+    "distance_cm": 5.4,
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:28+00:00",
+    "source": "fast_reflex",
+    "command": "set_led_state",
+    "arguments": {
+      "status": "normal"
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": 56.7,
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-10T14:44:28+00:00",
+    "source": "fast_reflex",
+    "command": "set_buzzer",
+    "arguments": {
+      "active": false
+    },
+    "result_ok": true,
+    "gas_index": 105,
+    "distance_cm": 56.7,
+    "severity": "low"
+  }
+]

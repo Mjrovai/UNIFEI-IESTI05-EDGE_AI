@@ -1,0 +1,42 @@
+TECNOLOGIA, JOGOS E CULTURA POP — GUIA DE CURIOSIDADES
+
+COMPUTADORES E INTERNET
+O ENIAC, apresentado em 1946, foi um dos primeiros computadores eletrônicos de uso geral. Ocupava uma sala inteira e usava milhares de válvulas. O transistor, inventado no fim da década de 1940, ajudou a tornar computadores menores, mais confiáveis e econômicos.
+
+A World Wide Web foi proposta por Tim Berners-Lee em 1989, no CERN. A Web usa a internet, mas os termos não são sinônimos: a internet é a rede mundial de redes; a Web é um dos serviços que funciona sobre ela, usando páginas e links. O primeiro site, criado no CERN, explicava o próprio projeto da World Wide Web.
+
+Um código QR armazena informação em duas dimensões e pode ser lido mesmo se parte do símbolo estiver danificada, graças à correção de erros. O GPS determina posições a partir de sinais de satélites e relógios muito precisos; um receptor normalmente precisa captar vários satélites para calcular sua posição tridimensional.
+
+Em aprendizado de máquina, um modelo é ajustado com exemplos. Um conjunto de treino ensina padrões, enquanto dados de teste ajudam a avaliar se o modelo funciona em casos que não viu. RAG significa geração aumentada por recuperação: antes de redigir uma resposta, o sistema recupera trechos relevantes de uma coleção de documentos e os fornece ao modelo de linguagem como contexto. Assim, a resposta pode se apoiar em fontes escolhidas em vez de depender apenas da memória do modelo.
+
+JOGOS ELETRÔNICOS
+Pong, lançado pela Atari em 1972, ajudou a popularizar os videogames de arcade. O jogo simulava uma partida simples de tênis de mesa com duas barras e uma bola quadrada. Space Invaders, criado por Tomohiro Nishikado e lançado em 1978, tornou-se um marco dos fliperamas e ajudou a estabelecer a ideia de pontuação máxima.
+
+Super Mario Bros. chegou ao Nintendo Entertainment System em 1985 no Japão. Mario, criado por Shigeru Miyamoto, já havia aparecido em Donkey Kong, de 1981. Sonic the Hedgehog estreou em 1991 como mascote da Sega, conhecido por correr em alta velocidade e coletar anéis.
+
+Minecraft foi criado por Markus Persson, conhecido como Notch, e sua primeira versão pública surgiu em 2009. O jogo ficou famoso por permitir que jogadores construíssem mundos com blocos e explorassem ambientes gerados proceduralmente. Tetris foi criado por Alexey Pajitnov em 1984; suas peças são chamadas tetraminós e cada uma é composta por quatro quadrados.
+
+No xadrez, o cavalo move-se em forma de L e pode saltar sobre outras peças. Em jogos de estratégia, uma boa decisão depende não só do estado atual, mas também de prever as consequências das ações. Jogos cooperativos recompensam objetivos compartilhados; jogos competitivos colocam jogadores ou equipes em disputa por uma vitória.
+
+CINEMA, MÚSICA E CULTURA POP
+O primeiro filme da série Star Wars, dirigido por George Lucas, estreou em 1977. Na ordem de lançamento, ele foi seguido por O Império Contra-Ataca, de 1980. A trilha sonora de John Williams tornou-se especialmente reconhecida, incluindo o tema principal e a Marcha Imperial.
+
+O universo cinematográfico da Marvel começou com Homem de Ferro, lançado em 2008 e estrelado por Robert Downey Jr. como Tony Stark. Pantera Negra, dirigido por Ryan Coogler, chegou aos cinemas em 2018 e apresentou Wakanda como uma nação fictícia altamente tecnológica.
+
+Doctor Who é uma série britânica de ficção científica que estreou na televisão em 1963. O protagonista, conhecido como Doutor, viaja pelo tempo e espaço em uma nave chamada TARDIS, que parece uma cabine telefônica azul. A capacidade de regeneração do personagem permitiu que diferentes atores assumissem o papel ao longo das décadas.
+
+Pokémon foi criado por Satoshi Tajiri e lançado pela Nintendo, Game Freak e Creatures no Japão em 1996. Pikachu tornou-se o Pokémon mais reconhecido da franquia. Na série, os treinadores capturam criaturas, treinam suas habilidades e participam de batalhas; o nome Pokémon é uma contração de “Pocket Monsters”.
+
+Em música, um sintetizador produz sons eletronicamente e pode imitar instrumentos ou criar timbres novos. O formato MIDI, lançado em 1983, permite que instrumentos e computadores troquem informações sobre notas e ritmo; ele registra instruções musicais, não necessariamente o áudio da apresentação.
+
+FATOS PARA O QUIZ
+• A Lua não emite luz própria: vemos principalmente a luz do Sol refletida em sua superfície.
+• O coração humano tem quatro câmaras: dois átrios e dois ventrículos.
+• O polvo tem três corações; dois bombeiam sangue para as brânquias e o terceiro para o resto do corpo.
+• A água pura congela perto de 0 °C ao nível do mar, mas impurezas e pressão podem alterar esse ponto.
+• O bambu é uma gramínea, não uma árvore, e algumas espécies podem crescer muito rapidamente.
+• Um ano-luz é uma unidade de distância: corresponde ao percurso da luz em um ano.
+• A capital do Japão é Tóquio, e a moeda oficial é o iene.
+• A fotossíntese usa energia luminosa para transformar água e dióxido de carbono em açúcares, liberando oxigênio.
+• O vulcão não “cospe fogo” como uma chama comum: pode expelir lava, cinzas e gases muito quentes.
+• Em uma pergunta de múltipla escolha, a resposta correta deve estar apoiada nos fatos do texto de referência.

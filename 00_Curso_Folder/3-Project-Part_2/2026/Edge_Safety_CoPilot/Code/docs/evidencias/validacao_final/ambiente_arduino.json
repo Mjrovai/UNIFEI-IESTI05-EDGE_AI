@@ -1,0 +1,85 @@
+{
+  "llama_commit": "e5cd6e34ba1070a3e39c49d2388d7f188ef4fe35",
+  "llama_version": "version: 1.1.0-dev (build 1, commit e5cd6e3)\nbuilt with GNU 14.2.0 for Linux aarch64",
+  "model_sha256": "fb044e93939a70469c905781334f5de1e6c8b608ced6cbc8c9249bd4127d9526  /home/arduino/models/Qwen_Qwen3.5-0.8B-Q4_K_M.gguf",
+  "model_bytes": "579615840",
+  "hostname": "uno-q",
+  "kernel": "Linux uno-q 6.16.7-g0dd6551ae96b #1 SMP PREEMPT Tue Sep 23 12:46:06 UTC 2025 aarch64 GNU/Linux",
+  "predeploy_telemetry": {
+    "gas_raw": 78,
+    "gas_index": 102,
+    "distance_cm": -1.0,
+    "echo_ok": false,
+    "led_state": "warning",
+    "buzzer_active": false,
+    "uptime_ms": 11047507
+  },
+  "predeploy_diag": {
+    "echo_err": "stuck_high",
+    "echo_idle": 0,
+    "echo_pu": 0,
+    "pulse_us": 25000,
+    "n_ok": 70062,
+    "n_no_rise": 7165,
+    "n_stuck": 12644,
+    "a0_raw": 78,
+    "a0_mv": 251,
+    "a0_spread": 3
+  },
+  "date_utc": "2026-12-10T14:13:45.707874+00:00",
+  "model_server_metadata": {
+    "id": "qwen3.5-0.8b",
+    "aliases": [
+      "qwen3.5-0.8b"
+    ],
+    "tags": [],
+    "object": "model",
+    "architecture": {
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "created": 1796913944,
+    "owned_by": "llamacpp",
+    "meta": {
+      "vocab_type": 2,
+      "n_vocab": 248320,
+      "n_ctx": 2048,
+      "n_ctx_train": 262144,
+      "n_embd": 1024,
+      "n_params": 772845888,
+      "size": 568653056,
+      "ftype": "Q4_K - Medium"
+    }
+  },
+  "deployed_sha256": {
+    "main.py": {
+      "board": "9e22c0927acc17745c7742aa638f8ff76bcd978dfc0cb0fcbf08f1d7f616b8b3",
+      "repository": "9e22c0927acc17745c7742aa638f8ff76bcd978dfc0cb0fcbf08f1d7f616b8b3",
+      "match": true
+    },
+    "hardware.py": {
+      "board": "76341a4dc0035a506fcc20c3e2ec4d55c39727eba032ecc51e2f4ad7bb74b141",
+      "repository": "76341a4dc0035a506fcc20c3e2ec4d55c39727eba032ecc51e2f4ad7bb74b141",
+      "match": true
+    },
+    "inference.py": {
+      "board": "9ea0a4378fb73b00f34ae00b17b230615d1d6923a6c972574293e683d09de991",
+      "repository": "9ea0a4378fb73b00f34ae00b17b230615d1d6923a6c972574293e683d09de991",
+      "match": true
+    },
+    "utils.py": {
+      "board": "c108c5020d951ad1411d7257812068190b62686bfaf1a36fbaa1d7b5607779a5",
+      "repository": "c108c5020d951ad1411d7257812068190b62686bfaf1a36fbaa1d7b5607779a5",
+      "match": true
+    },
+    "config.yaml": {
+      "board": "8928d50952f2ca541431bbb98c6cc0ae45a454ee471e38ac272c6740365b8015",
+      "repository": "8928d50952f2ca541431bbb98c6cc0ae45a454ee471e38ac272c6740365b8015",
+      "match": true
+    }
+  }
+}

@@ -1,0 +1,84 @@
+# Virtual Garden parameters. Values marked PLACEHOLDER must be validated
+# (LDR datasheet, board measurements). More sections are added step by step.
+
+sensors:
+  # DHT22 #2 simulates soil moisture: its air humidity is mapped linearly to 0-100 %.
+  soil_sim:
+    dry_humidity_pct: 66   # measured: sensor in the open air
+    wet_humidity_pct: 88   # measured: sensor in wet cotton
+
+# Simulated watering (button or agent). Adds points to the simulated soil value;
+# the effect fades by decay_pct_per_reading at each reading (30 s).
+watering:
+  boost_pct: 30                # points added per watering
+  decay_pct_per_reading: 10     # points lost per reading
+  min_interval_s: 90          # minimum time between waterings of the same plant
+  max_soil_pct_to_water: 60    # the agent only waters if the soil is at or below this
+
+# Light categories, named after Table 12-3 of the Virginia Cooperative Extension chapter
+# (direct / bright / average / low). The LDR is read
+# as raw ADC counts (12 bits, 0-4095; more light = higher value) and classified directly,
+# without converting to lux. min_adc is the lower bound of each category.
+# Values measured on this circuit (dark / room / strong light) by the team.
+# 'direct' SIMULATES direct sun (flashlight close to the LDR): a simplification of the
+# prototype, since the LDR cannot tell real sun from a strong lamp.
+light_classes:
+  - {name: low,     min_adc: 0}
+  - {name: average, min_adc: 700}
+  - {name: bright,  min_adc: 2000}
+  - {name: direct,  min_adc: 3000}
+
+# Default temperature rule. A plant can override comfort_min_c / comfort_max_c in its own
+# 'temperature' block below; damage_c stays shared. Source: the same chapter gives a general
+# range (70-80 F by day, 60-68 F at night) and says many foliage plants are damaged
+# below 50 F. 16 C ~ 60 F, 27 C ~ 80 F, 10 C ~ 50 F.
+temperature:
+  comfort_min_c: 16   # below: attention
+  comfort_max_c: 27   # above: attention
+  damage_c: 10        # below: alert
+
+# Plants (button 1 cycles through this list; keep the count equal to NUM_PLANTS in sketch.ino).
+# Light range: Table 12-3. soil_min_pct is a PROJECT PARAMETER on the simulated-soil
+# scale (the guide only gives the finger test, not a per-species frequency).
+plants:
+  - id: snake_plant
+    name: Snake plant
+    light_min: low
+    light_max: bright
+    soil_min_pct: 20
+    # No species-specific temperature in the sources read (Penn State, UGA): uses the default.
+  - id: pothos
+    name: Pothos
+    light_min: average
+    light_max: bright
+    soil_min_pct: 40
+    temperature:             # Clemson HGIC: 70-85 F day, 60-70 F night (60-85 F = 16-29 C)
+      comfort_min_c: 16
+      comfort_max_c: 29
+  - id: jade_plant
+    name: Jade plant
+    light_min: bright
+    light_max: direct       # likes full sun (Clemson); the other plants avoid direct sun
+    soil_min_pct: 20
+    temperature:             # Clemson HGIC / UConn: 50-55 F night, 60-75 F day (50-75 F = 10-24 C)
+      comfort_min_c: 10
+      comfort_max_c: 24
+
+# Language-model endpoint and agent limits. The llama-server and embedding server run on
+# the board host (systemd, see services/); main.py finds the host from the container's
+# default gateway.
+llm:
+  port: 8081                 # llama-server (chat + tools)
+  embed_port: 8082           # llama-server --embedding (bge-small, RAG)
+  model: qwen3.5-0.8b        # alias given to llama-server (--alias)
+  ask_timeout_s: 300         # agent: a cold prompt cache takes ~2 min to read (~10 tokens/s)
+  agent_temperature: 0.3     # tool selection wants low randomness
+  max_tokens: 300            # cap on each generation (generation runs at ~5.8 tokens/s)
+  max_steps: 6               # model calls per question
+
+# Data logging (folder relative to the app root). Created on first write.
+logging:
+  dir: data
+  sensors_csv: sensors.csv         # one row per reading (30 s)
+  commands_jsonl: commands.jsonl   # questions to the agent and waterings
+  max_bytes: 5000000               # rotated once (file.1) above this size

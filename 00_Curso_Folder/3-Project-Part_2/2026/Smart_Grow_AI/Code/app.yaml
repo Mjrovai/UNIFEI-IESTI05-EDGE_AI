@@ -1,0 +1,4 @@
+name: Smart Grow AI
+description: Intelligent plant monitoring
+ports: [7000]
+bricks: []

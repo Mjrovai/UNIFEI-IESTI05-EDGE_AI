@@ -1,0 +1,12 @@
+{
+    "endpoint": "http://192.168.0.192:8081/v1/chat/completions",
+    "plant": "Lettuce",
+    "temperature_min": 18,
+    "temperature_max": 27,
+    "humidity_min": 50,
+    "humidity_max": 80,
+    "light_min": 45,
+    "ldr_min": 60,
+    "ldr_max": 3830,
+    "interval": 15
+}

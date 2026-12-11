@@ -1,0 +1,14 @@
+{
+  "total": 13,
+  "conformity": 13,
+  "isolated": 13,
+  "fallbacks": 0,
+  "raw_decisions": 9,
+  "raw_tools": 9,
+  "guardrails": 4,
+  "latency_mean_s": 44.91476923076923,
+  "latency_min_s": 43.477,
+  "latency_max_s": 49.737,
+  "prefill_mean": 11.44923076923077,
+  "gen_mean": 4.466923076923076
+}

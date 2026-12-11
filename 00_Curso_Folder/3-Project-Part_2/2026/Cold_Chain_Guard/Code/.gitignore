@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.cache/
+build/
+*.log
+data/backup_old/
+data/meat_rag_index.json
+apply_meat_rag.sh
+update_door_and_terms.sh
+prepare_repo.sh
+push_to_github.sh

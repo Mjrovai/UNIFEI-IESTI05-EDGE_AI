@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "plant": "Lettuce",
+        "text": "Lettuce is a cool-season crop. It tolerates partial shade. Excessive heat can cause premature flowering and bitter leaves.",
+        "source": "University of Maryland Extension",
+        "url": "https://www.extension.umd.edu/resource/growing-lettuce-home-garden"
+    },
+    {
+        "id": 2,
+        "plant": "Lettuce",
+        "text": "Lettuce benefits from protection against intense afternoon sunlight during hot weather. Shade can help reduce heat stress.",
+        "source": "University of Maryland Extension",
+        "url": "https://www.extension.umd.edu/resource/growing-lettuce-home-garden"
+    },
+    {
+        "id": 3,
+        "plant": "Tomato",
+        "text": "Tomatoes are warm-season plants that thrive in sunny environments. They are sensitive to frost and cold conditions.",
+        "source": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes"
+    },
+    {
+        "id": 4,
+        "plant": "Tomato",
+        "text": "Tomatoes require good sunlight exposure for healthy growth and fruit production.",
+        "source": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes"
+    },
+    {
+        "id": 5,
+        "plant": "Sunflower",
+        "text": "Sunflowers prefer full sun. Strong light exposure supports flowering.",
+        "source": "NC State Extension",
+        "url": "https://plants.ces.ncsu.edu/plants/helianthus-annuus/"
+    },
+    {
+        "id": 6,
+        "plant": "Sunflower",
+        "text": "Common sunflowers prefer warm growing conditions and well-drained soil. They are sensitive to frost.",
+        "source": "NC State Extension",
+        "url": "https://plants.ces.ncsu.edu/plants/helianthus-annuus/"
+    }
+]

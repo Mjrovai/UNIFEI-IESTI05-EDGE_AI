@@ -1,0 +1,18 @@
+# Manifesto do App Lab — PERFIL ESTENDIDO.
+#
+# Três peças: sketch + Python + brick web_ui. Habilita o dashboard HTTP com
+# leituras, histórico, chat (RAG + function calling) e o botão de inspeção visual.
+#
+#     cp app_full.yaml app.yaml
+#     arduino-app-cli app start ~/ArduinoApps/verdant_greenhouse
+#
+# Requer que o brick arduino:web_ui esteja disponível na versão do App Lab
+# instalada. Se o app falhar ao preparar containers, volte para o perfil padrão
+# (app.yaml como entregue): o laço de controle não depende do dashboard.
+name: Verdant Greenhouse
+icon: 🌱
+description: >
+  Estufa inteligente com dashboard: AHT20 + BMP280 no MCU, decisão com SLM no
+  MPU, dashboard HTTP com histórico e chat sobre as fichas de manejo locais.
+bricks:
+  - arduino:web_ui

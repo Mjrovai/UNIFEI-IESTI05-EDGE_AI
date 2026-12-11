@@ -1,0 +1,13 @@
+# Python dependencies of the Verdant App.
+#
+# The application itself uses ONLY the Python standard library (urllib, csv,
+# json, threading, dataclasses). That is a deliberate decision: App Lab installs
+# this file from the network when the App starts, and a greenhouse controller
+# must still boot when the board has no internet access.
+#
+# Therefore there is nothing to install in production. The single optional
+# development dependency is listed below and is only used on a workstation when
+# running `python -m unittest discover tests`.
+#
+# No production requirements.
+# pytest>=8.0  ; development only, not needed on the board

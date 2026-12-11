@@ -1,0 +1,20 @@
+[Unit]
+Description=llama.cpp server (Qwen3.5-0.8B on UNO Q)
+After=network-online.target
+
+[Service]
+User=arduino
+WorkingDirectory=/home/arduino/llama.cpp
+ExecStart=/home/arduino/llama.cpp/build/bin/llama-server \
+  -m /home/arduino/models/Qwen_Qwen3.5-0.8B-Q8_0.gguf \
+  --host 0.0.0.0 --port 8081 \
+  -c 1024 -t 4 \
+  --reasoning off \
+  --reasoning-budget 0 \
+  --alias qwen3.5-0.8b
+Restart=on-failure
+RestartSec=10
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

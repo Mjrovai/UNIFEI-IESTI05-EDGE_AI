@@ -1,0 +1,25 @@
+[Unit]
+Description=llama.cpp Embedding Server (bge-small-en-v1.5 on UNO Q)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=arduino
+WorkingDirectory=/home/arduino/llama-runtime
+Environment=LD_LIBRARY_PATH=/home/arduino/llama-runtime
+ExecStart=/home/arduino/llama-runtime/llama-server \
+  --model /home/arduino/models/embed/bge-small-en-v1.5-q8_0.gguf \
+  --embedding \
+  --host 0.0.0.0 \
+  --port 8082 \
+  --threads 4 \
+  --ctx-size 2048 \
+  --batch-size 2048 \
+  --ubatch-size 2048 \
+  --alias bge-small
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

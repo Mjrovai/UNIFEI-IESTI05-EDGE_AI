@@ -1,0 +1,14 @@
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.bak
+*.pre-rag
+*.pre-dashboard
+*.tmp
+*.gguf
+.venv/
+venv/
+.env
+history.jsonl
+*.log

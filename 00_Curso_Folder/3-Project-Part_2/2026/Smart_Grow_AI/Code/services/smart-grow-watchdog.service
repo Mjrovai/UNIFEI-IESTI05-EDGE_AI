@@ -1,0 +1,18 @@
+[Unit]
+Description=Smart Grow AI Watchdog
+After=network-online.target docker.service llama-server.service llama-embedding.service
+Wants=network-online.target llama-server.service llama-embedding.service
+
+[Service]
+Type=simple
+User=arduino
+Group=arduino
+WorkingDirectory=/home/arduino/ArduinoApps/smart-grow-ai
+Environment=HOME=/home/arduino
+Environment=PATH=/home/arduino/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 -u /home/arduino/ArduinoApps/smart-grow-ai/watchdog.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

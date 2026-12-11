@@ -1,0 +1,15 @@
+profiles:
+  default:
+    fqbn: arduino:zephyr:unoq
+    platforms:
+      - platform: arduino:zephyr
+    libraries:
+      - Arduino_RouterBridge (0.4.4)
+      - Arduino_RPClite (0.3.1)
+      - MsgPack (0.4.2)
+      - DebugLog (0.8.4)
+      - ArxContainer (0.7.0)
+      - ArxTypeTraits (0.3.2)
+      - DHT sensor library (1.4.6)
+      - Adafruit Unified Sensor (1.1.14)
+default_profile: default

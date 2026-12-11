@@ -1,0 +1,30 @@
+# Unidade systemd de referencia para execucao do SLM 4-bit (Q4_K_M) no Arduino UNO Q
+# Instalar em /etc/systemd/system/llama-server-q4.service:
+#   sudo cp docs/llama-server-q4.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now llama-server-q4.service
+
+[Unit]
+Description=Local 4-bit SLM Inference Server (llama.cpp Qwen3.5-0.8B Q4_K_M) on Arduino UNO Q
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=arduino
+WorkingDirectory=/home/arduino
+ExecStart=/home/arduino/llama.cpp/build/bin/llama-server \
+  -m /home/arduino/models/Qwen_Qwen3.5-0.8B-Q4_K_M.gguf \
+  --alias qwen3.5-0.8b \
+  --host 0.0.0.0 \
+  --port 8081 \
+  --threads 4 \
+  --parallel 1 \
+  --ctx-size 2048 \
+  --jinja \
+  --reasoning off \
+  --reasoning-budget 0
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,146 @@
+/* Verdant dashboard - hand written, no framework, no CDN.
+   The board already spends its RAM on a language model; the browser should not
+   have to download 300 kB of JavaScript to see four numbers. */
+
+:root {
+  --bg: #0f1412;
+  --panel: #171f1c;
+  --panel-2: #1d2723;
+  --line: #2a3630;
+  --text: #e8efe9;
+  --muted: #8fa79a;
+  --green: #46d17d;
+  --amber: #f5b83d;
+  --blue: #5aa9f5;
+  --red: #ef5f5f;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px 600px at 20% -10%, #17241d 0%, var(--bg) 60%);
+  color: var(--text);
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  min-height: 100vh;
+}
+
+h1, h2, h3 { margin: 0; font-weight: 600; }
+h1 { font-size: 1.25rem; letter-spacing: -0.01em; }
+h2 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+h3 { font-size: 0.85rem; margin: 1.1rem 0 0.4rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; padding: 0.9rem 1.4rem;
+  border-bottom: 1px solid var(--line);
+  background: rgba(15, 20, 18, 0.85);
+  backdrop-filter: blur(8px);
+  position: sticky; top: 0; z-index: 10;
+}
+.brand { display: flex; align-items: center; gap: 0.7rem; }
+.leaf { font-size: 1.9rem; }
+.sub { margin: 0; color: var(--muted); font-size: 0.78rem; }
+.topbar-right { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+
+main { padding: 1.1rem 1.4rem 2rem; max-width: 1280px; margin: 0 auto; display: grid; gap: 1rem; }
+
+.grid { display: grid; gap: 1rem; }
+.readings { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.actuators { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.two { grid-template-columns: 1.15fr 1fr; }
+
+@media (max-width: 900px) {
+  .readings, .actuators { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .two { grid-template-columns: 1fr; }
+}
+
+.card {
+  background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.95rem 1rem;
+  display: flex; flex-direction: column; gap: 0.35rem;
+  min-width: 0;
+}
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+
+.metric .value { font-size: 2.1rem; font-weight: 600; letter-spacing: -0.02em; }
+.metric .value small { font-size: 0.9rem; color: var(--muted); margin-left: 0.2rem; font-weight: 400; }
+.metric .foot { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+
+.actuator { align-items: flex-start; }
+.lamp {
+  width: 100%; height: 10px; border-radius: 999px;
+  background: #26302c; margin: 0.4rem 0 0.2rem;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+.lamp-green.on { background: var(--green); box-shadow: 0 0 18px rgba(70, 209, 125, 0.55); }
+.lamp-amber.on { background: var(--amber); box-shadow: 0 0 18px rgba(245, 184, 61, 0.55); }
+.lamp-blue.on { background: var(--blue); box-shadow: 0 0 18px rgba(90, 169, 245, 0.55); }
+.state { margin: 0; font-weight: 600; }
+
+.chip, .badge {
+  font-size: 0.72rem; padding: 0.12rem 0.5rem; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--muted); white-space: nowrap;
+}
+.chip.ok, .badge-ok { color: #0d2a1b; background: var(--green); border-color: transparent; }
+.chip.watch, .badge-watch { color: #2a1f05; background: var(--amber); border-color: transparent; }
+.chip.alert, .badge-alert { color: #2b0d0d; background: var(--red); border-color: transparent; }
+.chip.low, .chip.borderline_low, .chip.high, .chip.borderline_high { color: var(--text); border-color: var(--amber); }
+.chip.unknown { color: var(--muted); }
+
+.muted { color: var(--muted); font-size: 0.78rem; margin: 0; }
+
+.btn {
+  background: #22302a; color: var(--text); border: 1px solid var(--line);
+  border-radius: 9px; padding: 0.45rem 0.8rem; font-size: 0.85rem;
+  cursor: pointer; transition: background 0.15s, border-color 0.15s;
+}
+.btn:hover { background: #2a3a33; border-color: #3c4f47; }
+.btn.active { background: var(--green); color: #0c2015; border-color: transparent; font-weight: 600; }
+.btn-wide { width: 100%; margin-top: 0.6rem; }
+.btn-small { padding: 0.32rem 0.6rem; font-size: 0.78rem; }
+.btn-row { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-top: 0.5rem; }
+
+.advice {
+  font-size: 1rem; font-weight: 500; margin: 0.35rem 0 0.6rem;
+  border-left: 3px solid var(--green); padding-left: 0.6rem; line-height: 1.35;
+}
+
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 0.18rem 0.8rem; margin: 0.2rem 0 0; font-size: 0.82rem; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+
+canvas { width: 100%; height: 210px; display: block; }
+.legend { display: flex; align-items: center; gap: 0.5rem; font-size: 0.72rem; color: var(--muted); }
+.key { display: inline-block; width: 14px; height: 3px; border-radius: 2px; }
+.key-temp { background: var(--amber); }
+.key-rh { background: var(--blue); }
+.key-vpd { background: var(--green); }
+
+.chat-log {
+  max-height: 190px; overflow-y: auto; display: flex; flex-direction: column;
+  gap: 0.4rem; margin: 0.5rem 0; padding-right: 0.3rem;
+}
+.msg { margin: 0; padding: 0.45rem 0.65rem; border-radius: 10px; font-size: 0.86rem; max-width: 92%; }
+.msg.bot { background: #1b2620; border: 1px solid var(--line); }
+.msg.user { background: #24382d; align-self: flex-end; }
+.msg.err { border-color: var(--red); color: #ffd9d9; }
+
+.chat-form { display: flex; gap: 0.4rem; }
+.chat-form input {
+  flex: 1; min-width: 0; background: #111815; color: var(--text);
+  border: 1px solid var(--line); border-radius: 9px; padding: 0.45rem 0.6rem; font-size: 0.86rem;
+}
+.chat-form input:focus { outline: none; border-color: var(--green); }
+
+footer {
+  border-top: 1px solid var(--line); padding: 0.9rem 1.4rem;
+  color: var(--muted); font-size: 0.75rem; text-align: center;
+}
+
+.stale { opacity: 0.45; }

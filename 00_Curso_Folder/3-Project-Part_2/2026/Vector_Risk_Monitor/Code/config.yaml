@@ -1,0 +1,49 @@
+llm:
+  base_url: auto
+  port: 8081
+  model: qwen3.5-0.8b
+  timeout_s: 90
+  max_tokens: 80
+  ask_max_tokens: 150
+  temperature: 0.2
+  retries: 1
+
+loop:
+  classify_every_s: 120
+
+  change_temp_c: 2.0
+  change_humidity_pct: 10
+  change_pressure_hpa: 1.5
+
+site:
+  altitude_m: 850
+fallback:
+  hot_c: 25.0
+  humid_pct: 70
+  low_pressure_hpa: 1005
+
+prompts:
+  include_facts: true
+  system: >
+    You are a dengue vector (Aedes aegypti) risk classifier for a household sensor node.
+    Each reading ends with facts computed by the sensor code; trust the facts.
+    Decide the risk from the facts: high = hot and humid and standing water;
+    medium = standing water, or hot and humid; low = anything else.
+    If rain is likely, mention it in the reason, but it does not change the level.
+    Reply ONLY with JSON: {"risk": "low" | "medium" | "high", "reason": "<one short sentence>"}.
+  few_shot:
+    - user: "temp=18.0C, humidity=40%, pressure=1018hPa, standing water=no | facts: hot=no, humid=no, standing water=no, rain likely=no"
+      assistant: '{"risk": "low", "reason": "Cool and dry with no standing water."}'
+    - user: "temp=27.5C, humidity=75%, pressure=1003hPa (falling 1.8 in 1h), standing water=no | facts: hot=yes, humid=yes, standing water=no, rain likely=yes"
+      assistant: '{"risk": "medium", "reason": "Hot and humid, and rain may fill containers soon."}'
+    - user: "temp=19.5C, humidity=55%, pressure=1016hPa, standing water=yes | facts: hot=no, humid=no, standing water=yes, rain likely=no"
+      assistant: '{"risk": "medium", "reason": "Standing water lets mosquitoes breed even in mild weather."}'
+    - user: "temp=31.0C, humidity=88%, pressure=1009hPa, standing water=yes | facts: hot=yes, humid=yes, standing water=yes, rain likely=no"
+      assistant: '{"risk": "high", "reason": "Hot, humid and standing water allows breeding."}'
+  ask_system: >
+    You are the assistant of a dengue vector risk monitor. Answer in at most three
+    sentences, using the current sensor readings and the last risk verdict given below.
+
+storage:
+  db: data/monitor.db
+  log_file: data/app.log

@@ -1,0 +1,46 @@
+vision:
+  crate_label: "Crate"
+  bottle_label: "Beer"
+  brick_confidence: 0.15      # Limiar baixo no Brick para permitir calibrar e depurar no Python
+  debounce_sec: 0.0
+  crate_confidence: 0.45
+  bottle_confidence: 0.35
+  nms_iou: 0.45
+  grid_cols: 4
+  grid_rows: 3
+  # Orientação da grade em relação à matriz 8x13
+  flip_x: false
+  flip_y: false
+  swap_axes: false            # Ative se a caixa aparecer em pé (3x4) na câmera
+  # Recorte interno (0.00 a 0.40) para descontar bordas plásticas e perspectiva da Crate
+  inset_left: 0.06
+  inset_right: 0.06
+  inset_top: 0.06
+  inset_bottom: 0.06
+  min_stable_frames: 3
+  crate_timeout_seconds: 3.0
+  stream_port: 4912
+
+status_rules:
+  half_count: 6               # led_mode = 1 (Amarelo)
+  full_count: 12              # led_mode = 2 (Vermelho; 0..5 e 7..11 = Verde)
+
+hardware:
+  poll_interval_seconds: 0.15
+  dht_poll_seconds: 3.0
+
+llm:
+  enabled: true
+  base_url: "auto"
+  port: 8081
+  chat_endpoint: "/v1/chat/completions"
+  health_endpoint: "/health"
+  model: "Qwen3.5-0.8B"
+  temperature: 0.1
+  max_tokens: 64
+  timeout_seconds: 60
+  auto_analyze_on_change: false
+
+server:
+  host: "0.0.0.0"
+  port: 5000

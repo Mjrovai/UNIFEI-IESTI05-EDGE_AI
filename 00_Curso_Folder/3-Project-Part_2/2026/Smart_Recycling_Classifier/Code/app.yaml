@@ -1,0 +1,8 @@
+name: Smart Recycling Classifier
+description: Dual-brain multimodal waste classifier with optical mouse trigger, potentiometer sensitivity control, and LED Matrix output
+icon: "♻️"
+ports:
+  - 7000
+bricks:
+  - mouse_sensor: {}
+

@@ -1,0 +1,40 @@
+slm:
+  port: 8081
+  model: "qwen3.5-0.8b"
+  timeout_sec: 80
+  temperature: 0.2
+  min_p: 0.05
+  max_tokens: 80
+  max_retries: 0
+
+rag:
+  enabled: true
+  embedding_port: 8082
+  embedding_model: "bge-small"
+  kb_file: "kb/vacuum_meat_kb.md"
+  index_file: "data/meat_rag_index.json"
+  top_k_eval: 1
+  top_k_ask: 1
+
+thresholds:
+  temp_c:
+    min_valid: -40.0
+    freeze_high: -1.0
+    freeze_medium: 0.0
+    medium: 2.0
+    high: 4.0
+  humidity_pct:
+    medium: 80.0
+    high: 88.0
+  door_open_sec:
+    medium: 20
+    high: 45
+
+flask:
+  host: "0.0.0.0"
+  port: 7000
+
+logging:
+  data_dir: "data"
+  csv_file: "data/telemetry_log.csv"
+  jsonl_file: "data/verdicts_log.jsonl"

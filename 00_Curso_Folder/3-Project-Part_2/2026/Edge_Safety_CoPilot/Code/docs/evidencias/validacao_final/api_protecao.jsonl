@@ -1,0 +1,3 @@
+{"utc": "2026-12-10T14:15:16.810620+00:00", "path": "/api/led/off", "http_code": 409, "response": {"detail": "Atuacao manual desabilitada; politica reativa tem prioridade."}, "expected_rejection": true}
+{"utc": "2026-12-10T14:15:16.829810+00:00", "path": "/api/buzzer/off", "http_code": 409, "response": {"detail": "Atuacao manual desabilitada; politica reativa tem prioridade."}, "expected_rejection": true}
+{"utc": "2026-12-10T14:15:16.848684+00:00", "path": "/api/reactive/off", "http_code": 409, "response": {"detail": "O modo reativo nao pode ser pausado pela API."}, "expected_rejection": true}

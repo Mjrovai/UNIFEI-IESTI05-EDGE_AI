@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-10T14:14:03+00:00",
+  "reactive_mode": true,
+  "manual_override_remaining_sec": 0.0,
+  "telemetry": {
+    "gas_raw": 78,
+    "gas_index": 102,
+    "distance_cm": 62.3,
+    "echo_ok": true,
+    "led_state": "normal",
+    "buzzer_active": false,
+    "uptime_ms": 11065325,
+    "rpc_ok": true,
+    "rpc_error": null
+  },
+  "tags": {
+    "gas_status": "NORMAL",
+    "proximity_status": "SEGURA",
+    "combined_risk": false,
+    "warning_index": 300.0,
+    "critical_index": 600.0,
+    "danger_cm": 30.0,
+    "critical_cm": 15.0
+  },
+  "diag": {
+    "echo_err": "ok",
+    "echo_idle": 0,
+    "echo_pu": 0,
+    "pulse_us": 3629,
+    "n_ok": 70164,
+    "n_no_rise": 7165,
+    "n_stuck": 12687,
+    "a0_raw": 78,
+    "a0_mv": 251,
+    "a0_spread": 3,
+    "rpc_ok": true,
+    "rpc_error": null
+  },
+  "slm_busy": true,
+  "slm_elapsed_sec": 0.5,
+  "slm_current_reason": "regime_change:NORMAL_SEGURA",
+  "last_assessment": null,
+  "last_slm_metrics": null,
+  "metrics": {
+    "updated_at": "2026-12-10T14:14:02+00:00",
+    "total_sensor_polls": 3,
+    "total_slm_inferences": 0,
+    "valid_json_count": 0,
+    "valid_json_rate_pct": 0.0,
+    "slm_raw_match_count": 0,
+    "slm_raw_accuracy_pct": 0.0,
+    "slm_tools_match_count": 0,
+    "slm_tools_accuracy_pct": 0.0,
+    "guardrail_overrides_count": 0,
+    "fallback_count": 0,
+    "mean_latency_sec": 0.0,
+    "min_latency_sec": 0.0,
+    "max_latency_sec": 0.0,
+    "mean_prefill_tok_per_sec": 0.0,
+    "mean_gen_tok_per_sec": 0.0,
+    "system_resources": {
+      "ram_used_mb": 1904.0,
+      "ram_total_mb": 3669.9,
+      "ram_pct": 51.9,
+      "cpu_load_1m": 3.26,
+      "soc_temp_c": 67.8
+    },
+    "recent_inferences": []
+  },
+  "recent_commands": [
+    {
+      "timestamp": "2026-12-10T14:14:02+00:00",
+      "source": "fast_reflex",
+      "command": "set_led_state",
+      "arguments": {
+        "status": "normal"
+      },
+      "result_ok": true,
+      "gas_index": 102,
+      "distance_cm": 68.9,
+      "severity": "low"
+    },
+    {
+      "timestamp": "2026-12-10T14:14:02+00:00",
+      "source": "fast_reflex",
+      "command": "set_buzzer",
+      "arguments": {
+        "active": false
+      },
+      "result_ok": true,
+      "gas_index": 102,
+      "distance_cm": 68.9,
+      "severity": "low"
+    }
+  ]
+}

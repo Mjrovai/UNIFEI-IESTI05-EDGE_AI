@@ -1,0 +1,25 @@
+[Unit]
+Description=llama.cpp server (Qwen3.5-0.8B on Arduino UNO Q)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=arduino
+WorkingDirectory=/home/arduino/llama-runtime
+Environment="LD_LIBRARY_PATH=/home/arduino/llama-runtime"
+ExecStart=/home/arduino/llama-runtime/llama-server \
+  -m /home/arduino/models/Qwen_Qwen3.5-0.8B-Q8_0.gguf \
+  --host 0.0.0.0 --port 8081 \
+  --jinja \
+  -c 4096 -t 4 \
+  --batch-size 512 --ubatch-size 64 \
+  -n 256 \
+  --reasoning off \
+  --reasoning-budget 0 \
+  --alias qwen3.5-0.8b
+Restart=on-failure
+RestartSec=10
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,22 @@
+# Copy to /etc/systemd/system/llama-server.service, then:
+#   sudo systemctl daemon-reload && sudo systemctl enable --now llama-server
+[Unit]
+Description=llama.cpp server (Qwen3.5-0.8B on UNO Q) for Vector Risk Monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=arduino
+WorkingDirectory=/home/arduino/llama.cpp
+ExecStart=/home/arduino/llama.cpp/build/bin/llama-server \
+  --model /home/arduino/models/Qwen_Qwen3.5-0.8B-Q8_0.gguf \
+  --host 0.0.0.0 --port 8081 \
+  --ctx-size 2048 --parallel 1 --threads 4 --jinja \
+  --reasoning off --reasoning-budget 0 \
+  --alias qwen3.5-0.8b
+Restart=on-failure
+RestartSec=10
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

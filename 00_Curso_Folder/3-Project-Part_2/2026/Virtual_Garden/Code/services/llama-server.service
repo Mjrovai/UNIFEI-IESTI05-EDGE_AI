@@ -1,0 +1,20 @@
+[Unit]
+Description=Virtual Garden SLM (llama-server, Qwen3.5-0.8B) on port 8081
+After=network.target
+
+[Service]
+Type=simple
+User=__USER__
+ExecStart=__HOME__/llama.cpp/build/bin/llama-server \
+  --model __HOME__/models/Qwen_Qwen3.5-0.8B-Q8_0.gguf \
+  --alias qwen3.5-0.8b --host 0.0.0.0 --port 8081 \
+  --jinja --reasoning off --reasoning-budget 0 \
+  --ctx-size 8192 --parallel 1 --threads 4 \
+  --batch-size 512 --ubatch-size 64 --predict 1024
+Restart=on-failure
+RestartSec=5
+# Model load takes a while on the UNO Q; do not kill it too early.
+TimeoutStartSec=120
+
+[Install]
+WantedBy=multi-user.target

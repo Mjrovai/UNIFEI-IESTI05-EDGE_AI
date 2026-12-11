@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vector Risk Monitor</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #f4f5f2; color: #222; }
+  main { max-width: 880px; margin: 0 auto; padding: 24px 16px; }
+  h1 { font-size: 22px; margin: 0 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+  .card { background: #fff; border-radius: 10px; padding: 14px 16px; border: 1px solid #e3e3de; }
+  .label { font-size: 12px; color: #777; text-transform: uppercase; letter-spacing: .04em; }
+  .value { font-size: 24px; margin-top: 4px; }
+  .risk { font-size: 28px; font-weight: 600; text-transform: uppercase; }
+  .low { color: #2f7d32; } .medium { color: #b7791f; } .high { color: #c0392b; }
+  .wide { grid-column: 1 / -1; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  td, th { text-align: left; padding: 6px 4px; border-bottom: 1px solid #eee; }
+  input[type=text] { width: 70%; padding: 8px; border: 1px solid #ccc; border-radius: 6px; }
+  button { padding: 8px 14px; border: 0; border-radius: 6px; background: #2d4a7a; color: #fff; cursor: pointer; }
+  .muted { color: #888; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Vector Risk Monitor <span id="busy" class="muted"></span></h1>
+  <div class="grid">
+    <div class="card"><div class="label">Temperature</div><div class="value" id="t">–</div></div>
+    <div class="card"><div class="label">Humidity</div><div class="value" id="h">–</div></div>
+    <div class="card"><div class="label">Pressure (sea level)</div><div class="value" id="l">–</div></div>
+    <div class="card"><div class="label">Standing water</div><div class="value" id="w">–</div></div>
+    <div class="card wide"><div class="label">Risk</div>
+      <div class="risk" id="risk">–</div><div id="reason"></div>
+      <div class="muted" id="vmeta"></div></div>
+    <div class="card wide"><div class="label">Model performance</div><div id="perf" class="muted">–</div></div>
+    <div class="card wide"><div class="label">Ask the monitor</div>
+      <p><input type="text" id="q" placeholder="Should I worry about mosquitoes today?">
+         <button onclick="ask()">Ask</button></p>
+      <div id="answer"></div></div>
+    <div class="card wide"><div class="label">Recent verdicts</div>
+      <table><thead><tr><th>Time</th><th>Risk</th><th>Source</th><th>Latency</th><th>Reason</th></tr></thead>
+      <tbody id="hist"></tbody></table></div>
+  </div>
+</main>
+<script>
+const fmt = (v, u) => v === null || v === undefined ? "–" : v + u;
+const time = ts => new Date(ts * 1000).toLocaleTimeString();
+async function refresh() {
+  try {
+    const s = await (await fetch("/api/status")).json();
+    const r = s.reading;
+    if (r) {
+      t.textContent = fmt(r.temp_c, " °C"); h.textContent = fmt(r.humidity_pct, " %");
+      const tr = r.pressure_trend_hpa;
+      l.textContent = fmt(r.pressure_hpa, " hPa") + (tr ? (tr < 0 ? " ↓" : " ↑") + Math.abs(tr) : "");
+      w.textContent = r.standing_water ? "yes" : "no";
+    }
+    busy.textContent = s.busy ? "· model thinking…" : "";
+    const v = s.verdict;
+    if (v) {
+      risk.textContent = v.risk; risk.className = "risk " + v.risk;
+      reason.textContent = v.reason;
+      vmeta.textContent = `${v.source} · ${fmt(v.latency_s, " s")} · prompt ${fmt(v.prompt_tps, " tok/s")} · gen ${fmt(v.gen_tps, " tok/s")}`;
+    }
+    const m = s.model, sy = s.system;
+    perf.textContent = `${m.verdicts} verdicts · avg latency ${fmt(m.avg_latency_s, " s")} · prompt ${fmt(m.avg_prompt_tps, " tok/s")} · gen ${fmt(m.avg_gen_tps, " tok/s")} · fallbacks ${m.fallbacks} · RAM ${fmt(sy.mem_used_mb, " MB")} · SoC ${fmt(sy.soc_temp_c, " °C")}`;
+    const hst = await (await fetch("/api/history?n=8")).json();
+    hist.innerHTML = hst.verdicts.map(x =>
+      `<tr><td>${time(x.ts)}</td><td class="${x.risk}">${x.risk}</td><td>${x.source}</td><td>${fmt(x.latency_s, " s")}</td><td>${x.reason}</td></tr>`).join("");
+  } catch (e) { busy.textContent = "· dashboard offline"; }
+}
+async function ask() {
+  const question = q.value.trim();
+  if (!question) { answer.textContent = "Type a question first."; return; }
+  answer.textContent = "Thinking… (this takes 20–60 s on the UNO Q)";
+  const r = await fetch("/api/ask", {method: "POST", headers: {"Content-Type": "application/json"},
+                                    body: JSON.stringify({question})});
+  const d = await r.json();
+  answer.textContent = d.answer ? `${d.answer}  (${d.latency_s} s)` : d.error;
+}
+refresh(); setInterval(refresh, 3000);
+</script>
+</body>
+</html>

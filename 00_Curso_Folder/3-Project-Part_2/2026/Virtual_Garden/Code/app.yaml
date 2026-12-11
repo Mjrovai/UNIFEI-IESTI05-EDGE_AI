@@ -1,0 +1,7 @@
+name: Virtual Garden
+description: "Virtual garden: houseplant monitoring with sensors, rule-based alerts and a local SLM with RAG, via Bridge RPC and Flask"
+icon: 🌿
+version: "1.0.0"
+ports:
+  - 7000
+bricks: []

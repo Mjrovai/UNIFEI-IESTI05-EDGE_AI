@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classificador Inteligente de Reciclagem</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <h1>Classificador Inteligente de Reciclagem</h1>
+    <div class="subtitle">
+      Arduino UNO Q &bull; Câmera 480p &bull; Sensor Óptico (Mouse) &bull; Potenciômetro &bull; Qwen3.5-0.8B &bull; Matriz 8x13
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Câmera ao Vivo (480p)</h2>
+        <div class="cam-wrap">
+          <img id="livePreview" src="/snapshot" alt="Aguardando câmera 480p..." />
+        </div>
+
+        <div class="sensor-box">
+          <div class="sensor-header">
+            <span>Sensor Óptico (Mouse): <strong id="mouseStatusVal" class="pill-warn">Desconectado</strong></span>
+            <span>Sensibilidade: <strong id="sensitivityVal">50% (limiar: 131.2)</strong></span>
+          </div>
+          <div class="progress-track">
+            <div id="sensitivityBar" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="btnAnalyze" type="button">Classificar Resíduo Agora</button>
+          <button id="btnContinuous" type="button" class="toggle-on">
+            Disparo por Mouse: ATIVADO
+          </button>
+          <label class="file-btn">
+            Testar Imagem do PC
+            <input type="file" id="fileInput" accept="image/*" />
+          </label>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Resultado da Classificação</h2>
+        <div id="categoryBadge" class="badge idle">AGUARDANDO</div>
+        <div id="reasonBox" class="reason">
+          Aguardando posicionamento do resíduo sobre o sensor óptico do mouse...
+        </div>
+        <ul class="meta">
+          <li><span class="label">Objeto identificado</span><strong id="itemVal">--</strong></li>
+          <li><span class="label">Destinação reciclável</span><strong id="recyclableVal">--</strong></li>
+          <li><span class="label">Disparo automático (Mouse)</span><strong id="contVal">ATIVADO</strong></li>
+          <li><span class="label">Ícone Matriz 8x13</span><strong id="matrixVal">--</strong></li>
+          <li><span class="label">Latência SLM</span><strong id="latencyVal">--</strong></li>
+          <li><span class="label">Origem do disparo</span><strong id="sourceVal">--</strong></li>
+          <li><span class="label">Última atualização</span><strong id="timeVal">--</strong></li>
+        </ul>
+        <div id="statusMsg" class="foot">Captura fluida em 480p ativa.</div>
+      </div>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
+

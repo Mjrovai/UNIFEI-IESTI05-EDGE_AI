@@ -1,0 +1,19 @@
+# Manifesto do App Lab — PERFIL PADRÃO (entregue).
+#
+# Duas peças em vez de três: sketch + Python, sem o brick web_ui. É o perfil que
+# roda no vídeo e o que menos depende de infraestrutura.
+#
+# Perfil estendido (dashboard HTTP, RAG, function calling):
+#
+#     cp app_full.yaml app.yaml
+#     arduino-app-cli app start ~/ArduinoApps/verdant_greenhouse
+#
+# E para voltar a este:
+#
+#     git checkout app.yaml    (ou copie este conteúdo de volta)
+name: Verdant Greenhouse
+icon: 🌱
+description: >
+  Estufa inteligente: AHT20 + BMP280 no MCU, decisão com SLM no MPU, atuadores
+  simulados por LED, política local de segurança e fallback determinístico.
+  Perfil padrão sem dashboard HTTP; telemetria e decisões em CSV/JSONL.

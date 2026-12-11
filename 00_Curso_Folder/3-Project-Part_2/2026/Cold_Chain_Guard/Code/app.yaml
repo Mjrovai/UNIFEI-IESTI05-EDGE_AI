@@ -1,0 +1,7 @@
+name: Cold-Chain Guard
+description: "Monitor inteligente de cadeia fria e estoque perecível com SLM local via Bridge RPC e Flask"
+icon: ❄️
+version: "1.0.0"
+ports:
+  - 7000
+bricks: []

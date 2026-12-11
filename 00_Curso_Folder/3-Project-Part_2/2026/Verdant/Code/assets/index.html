@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Verdant - Estufa Inteligente</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="leaf">&#127793;</span>
+      <div>
+        <h1>Verdant</h1>
+        <p class="sub">Assistente de estufa com SLM no Arduino UNO Q</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span id="mode-badge" class="badge badge-ok">auto</span>
+      <span id="model-badge" class="badge">modelo: ...</span>
+      <span id="age-badge" class="badge">sensores: ...</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= leituras ================= -->
+    <section class="grid readings">
+      <article class="card metric" id="card-temp">
+        <h2>Temperatura</h2>
+        <div class="value"><span id="temp">--</span><small>&deg;C</small></div>
+        <div class="foot"><span id="temp-status" class="chip">--</span><span id="temp-target" class="muted"></span></div>
+      </article>
+      <article class="card metric" id="card-rh">
+        <h2>Umidade relativa</h2>
+        <div class="value"><span id="rh">--</span><small>%</small></div>
+        <div class="foot"><span id="rh-status" class="chip">--</span><span id="rh-target" class="muted"></span></div>
+      </article>
+      <article class="card metric" id="card-vpd">
+        <h2>VPD</h2>
+        <div class="value"><span id="vpd">--</span><small>kPa</small></div>
+        <div class="foot"><span id="vpd-status" class="chip">--</span><span id="vpd-target" class="muted"></span></div>
+      </article>
+      <article class="card metric" id="card-p">
+        <h2>Pressao</h2>
+        <div class="value"><span id="pressure">--</span><small>hPa</small></div>
+        <div class="foot"><span id="p-trend" class="chip">--</span><span id="dew" class="muted"></span></div>
+      </article>
+    </section>
+
+    <!-- ================= atuadores ================= -->
+    <section class="grid actuators">
+      <article class="card actuator" id="act-pump">
+        <h2>Bomba (irrigacao)</h2>
+        <div class="lamp lamp-green"></div>
+        <p class="state" id="pump-state">desligada</p>
+        <p class="muted" id="pump-budget"></p>
+      </article>
+      <article class="card actuator" id="act-fan">
+        <h2>Ventoinha</h2>
+        <div class="lamp lamp-amber"></div>
+        <p class="state" id="fan-state">0 %</p>
+        <p class="muted" id="fan-note">ventilacao</p>
+      </article>
+      <article class="card actuator" id="act-light">
+        <h2>Luz de cultivo</h2>
+        <div class="lamp lamp-blue"></div>
+        <p class="state" id="light-state">0 %</p>
+        <p class="muted" id="light-note">fotoperiodo 06h-22h</p>
+      </article>
+      <article class="card actuator">
+        <h2>Modo de controle</h2>
+        <div class="btn-row">
+          <button data-mode="auto" class="btn">Auto</button>
+          <button data-mode="local" class="btn">Local (MCU)</button>
+        </div>
+        <p class="muted" id="mode-note">toque longo no botao tambem alterna</p>
+      </article>
+    </section>
+
+    <!-- ================= grafico + decisao ================= -->
+    <section class="grid two">
+      <article class="card">
+        <div class="card-head">
+          <h2>Historico</h2>
+          <div class="legend">
+            <span class="key key-temp"></span> T
+            <span class="key key-rh"></span> UR
+            <span class="key key-vpd"></span> VPD
+          </div>
+        </div>
+        <canvas id="chart" width="720" height="220"></canvas>
+        <p class="muted" id="chart-note">amostras de 2 s</p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Ultima decisao</h2>
+          <span id="decision-source" class="badge">--</span>
+        </div>
+        <p class="advice" id="advice">aguardando o primeiro ciclo...</p>
+        <dl class="kv">
+          <dt>Diagnostico</dt><dd id="diagnosis">--</dd>
+          <dt>Severidade</dt><dd id="severity">--</dd>
+          <dt>Gatilho</dt><dd id="trigger">--</dd>
+          <dt>Hora</dt><dd id="decision-at">--</dd>
+          <dt>Latencia modelo</dt><dd id="llm-latency">--</dd>
+          <dt>Fim-a-fim</dt><dd id="e2e-latency">--</dd>
+          <dt>Tokens/s (ger.)</dt><dd id="tok-rate">--</dd>
+          <dt>Confianca</dt><dd id="confidence">--</dd>
+        </dl>
+        <button id="btn-advice" class="btn btn-wide">Consultar o modelo agora</button>
+        <div class="btn-row">
+          <button data-irrigate="3" class="btn btn-small">Irrigar 3 min</button>
+          <button data-irrigate="5" class="btn btn-small">5 min</button>
+          <button data-irrigate="10" class="btn btn-small">10 min</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================= chat ================= -->
+    <section class="grid two">
+      <article class="card">
+        <h2>Pergunte ao Verdant</h2>
+        <div class="chat-log" id="chat-log">
+          <p class="msg bot">Pergunte algo sobre a estufa: "devo irrigar hoje?", "qual o VPD ideal do manjericao?"</p>
+        </div>
+        <form id="chat-form" class="chat-form">
+          <input id="chat-input" type="text" placeholder="sua pergunta..." autocomplete="off" />
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+        <p class="muted" id="chat-note"></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Cultura</h2>
+          <span id="plant-label" class="badge">--</span>
+        </div>
+        <div class="btn-row" id="plant-buttons"></div>
+        <h3>Diagnostico do sistema</h3>
+        <dl class="kv">
+          <dt>Sensores</dt><dd id="diag-sensors">--</dd>
+          <dt>RAM do app</dt><dd id="diag-rss">--</dd>
+          <dt>Temperatura do SoC</dt><dd id="diag-soc">--</dd>
+          <dt>Decisoes</dt><dd id="diag-count">--</dd>
+          <dt>Fallbacks</dt><dd id="diag-fallback">--</dd>
+          <dt>Base de conhecimento</dt><dd id="diag-kb">--</dd>
+        </dl>
+
+        <h3>Olhar a planta (opcional)</h3>
+        <button id="btn-look" class="btn btn-wide">Tirar foto e descrever</button>
+        <p class="muted" id="vision-result">
+          Exige webcam + modelo multimodal (desligado por padrao em config.yaml).
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span id="footer-build">Verdant 1.0.0 &middot; todas as inferencias rodam localmente no UNO Q</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

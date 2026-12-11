@@ -1,0 +1,61 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "get_plant_status",
+      "description": "Everything about the monitored plant: live sensor readings, limits, active alerts, soil moisture and last watering.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "list_plants",
+      "description": "List the plants and which one is selected.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_care_guide",
+      "description": "Search the plant care guide: species sheets and general indoor care (light, watering, soil, temperature, humidity, fertilizer, repotting, pests, problems, toxicity).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "English keywords"
+          },
+          "plant": {
+            "type": "string",
+            "description": "Plant id. Omit to search all."
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "activate_watering",
+      "description": "Turn on the watering system for the monitored plant now (use it when the user orders watering). May refuse (too soon, or soil not dry); then report why.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    }
+  }
+]

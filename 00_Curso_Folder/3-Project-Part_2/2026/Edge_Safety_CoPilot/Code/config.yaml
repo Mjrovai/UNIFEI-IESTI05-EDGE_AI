@@ -1,0 +1,28 @@
+# Configuracao geral do Edge Safety Co-Pilot
+
+slm:
+  base_url: "http://127.0.0.1:8081/v1"
+  model_alias: "qwen3.5-0.8b"
+  temperature: 0.1
+  max_tokens: 160
+  timeout_sec: 150  # por chamada HTTP, incluindo prefill no início a frio
+
+hardware:
+  poll_interval_sec: 2.0
+  gas_sensor:
+    type: "MQ-2"
+    warning_threshold: 300
+    critical_threshold: 600
+  proximity_sensor:
+    type: "HC-SR04" # ou "PIR"
+    danger_distance_cm: 30.0
+    critical_distance_cm: 15.0
+
+logging:
+  csv_path: "data/sensor_log.csv"
+  commands_path: "data/command_history.json"
+  metrics_path: "data/performance_metrics.json"
+
+web:
+  host: "0.0.0.0"
+  port: 5000

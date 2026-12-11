@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="470" fill="#f8fafc" rx="12"/>
+  <text x="490" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#0f172a">Arquitetura Dual-Brain — Edge Safety Co-Pilot (Arduino UNO Q)</text>
+  <text x="490" y="50" text-anchor="middle" font-size="11" fill="#475569">Reflexo Físico (período nominal) (STM32 + Loop 0,25 s) + Raciocínio Contextual Local (Qwen3.5-0.8B Q4_K_M + Guardrail)</text>
+
+  <!-- Coluna MCU -->
+  <rect x="20" y="66" width="292" height="384" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="166" y="90" text-anchor="middle" font-size="14" font-weight="bold" fill="#1d4ed8">MCU Real-Time (STM32U585)</text>
+  <text x="166" y="108" text-anchor="middle" font-size="11" fill="#475569">ARM Cortex-M33 @ 160 MHz • Zephyr RTOS</text>
+
+  <rect x="30" y="124" width="272" height="128" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="166" y="146" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">1. Aquisição Física (120 ms)</text>
+  <text x="166" y="166" text-anchor="middle" font-size="9.5" fill="#334155">• MQ-2 Gás/Fumaça → A0 (divisor 4,7k/4,7k → 2,5 V)</text>
+  <text x="166" y="184" text-anchor="middle" font-size="9.5" fill="#334155">  16 amostras + índice compensado (0–1023)</text>
+  <text x="166" y="204" text-anchor="middle" font-size="9.5" fill="#334155">• HC-SR04 Ultrassônico → TRIG D6 / ECHO D7</text>
+  <text x="166" y="222" text-anchor="middle" font-size="9.5" fill="#334155">  Divisor 4,7k/4,7k + mediana móvel de 3 ecos</text>
+  <text x="166" y="240" text-anchor="middle" font-size="9.2" fill="#64748b">Diagnóstico elétrico: get_diag() (a0_mv, echo_err)</text>
+
+  <rect x="30" y="290" width="272" height="142" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+  <text x="166" y="312" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">6. Atuadores Físicos (Determinísticos)</text>
+  <text x="166" y="334" text-anchor="middle" font-size="9.8" fill="#1d4ed8">• LED Azul (D4, R5=4,7 kΩ) → normal</text>
+  <text x="166" y="352" text-anchor="middle" font-size="9.8" fill="#b45309">• LED Azul + Vermelho (D4/D5) → warning</text>
+  <text x="166" y="370" text-anchor="middle" font-size="9.8" fill="#b91c1c">• LED Vermelho (D5, R6=4,7 kΩ) → critical</text>
+  <text x="166" y="390" text-anchor="middle" font-size="9.3" fill="#334155">• Buzzer Passivo (D9, R7=1 kΩ, k_timer 2,5/1,67 kHz)</text>
+  <text x="166" y="410" text-anchor="middle" font-size="9.3" fill="#64748b">Espelhamento nos LEDs RGB (LED3/LED4) + Matriz 8×13</text>
+
+  <!-- Coluna Bridge RPC -->
+  <rect x="334" y="150" width="160" height="220" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="414" y="178" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#92400e">2 &amp; 5. Bridge RPC</text>
+  <text x="414" y="196" text-anchor="middle" font-size="10" fill="#78350f">Arduino_RouterBridge</text>
+  <text x="414" y="212" text-anchor="middle" font-size="9" fill="#78350f">MsgPack IPC/UART (duplo buf.)</text>
+  <text x="414" y="246" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#2563eb">get_telemetry() →</text>
+  <text x="414" y="264" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#2563eb">get_diag() →</text>
+  <text x="414" y="314" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#059669">← set_led_state(s)</text>
+  <text x="414" y="332" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#059669">← set_buzzer(bool)</text>
+
+  <!-- Coluna MPU Linux -->
+  <rect x="516" y="66" width="444" height="384" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="738" y="90" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">MPU Linux (Qualcomm QRB2210)</text>
+  <text x="738" y="108" text-anchor="middle" font-size="11" fill="#475569">4× ARM Cortex-A53 • Debian • 3.669 MB RAM Utilizável</text>
+
+  <rect x="534" y="124" width="408" height="142" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="738" y="146" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">3. Orquestrador Dual-Loop &amp; Persistência (Container App)</text>
+  <text x="738" y="166" text-anchor="middle" font-size="10.5" fill="#334155">• Loop Rápido (0,25 s): hardware.py → reflexo reativo (meta &lt; 0,5 s)</text>
+  <text x="738" y="184" text-anchor="middle" font-size="10.5" fill="#334155">• Worker SLM assíncrono: avalia mudanças de regime e perguntas</text>
+  <text x="738" y="202" text-anchor="middle" font-size="10.5" fill="#334155">• Interface: FastAPI Dashboard (:5000) + Terminal (--cli)</text>
+  <text x="738" y="220" text-anchor="middle" font-size="10.5" fill="#334155">• DataLogger (utils.py → data/): sensor_log.csv,</text>
+  <text x="738" y="236" text-anchor="middle" font-size="10.5" fill="#334155">  command_history.json e performance_metrics.json</text>
+  <text x="738" y="254" text-anchor="middle" font-size="10" fill="#64748b">main.py + hardware.py + utils.py (100% offline)</text>
+
+  <rect x="534" y="302" width="408" height="130" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="738" y="324" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#5b21b6">4. Motor SLM Local (:8081) &amp; Guardrail (inference.py)</text>
+  <text x="738" y="344" text-anchor="middle" font-size="10.5" fill="#334155">• llama-server Qwen3.5-0.8B (Q4_K_M, 569 MB, n_ctx=2048)</text>
+  <text x="738" y="362" text-anchor="middle" font-size="10.5" fill="#334155">• Pré-processamento simbólico (evaluate_safety_policy)</text>
+  <text x="738" y="380" text-anchor="middle" font-size="10.5" fill="#334155">• Function Calling consultivo + JSON / Pydantic</text>
+  <text x="738" y="398" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#6d28d9">• Guardrail + fallback; apenas loop rápido atua</text>
+  <text x="738" y="418" text-anchor="middle" font-size="10" fill="#64748b">Ensaio: 44,92 s • 4,47 tok/s • RSS 538–1043 MiB</text>
+
+  <!-- Setas -->
+  <line x1="296" y1="186" x2="332" y2="210" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowBlue)"/>
+  <line x1="494" y1="210" x2="532" y2="186" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowBlue)"/>
+
+  <line x1="686" y1="266" x2="686" y2="300" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <text x="678" y="287" text-anchor="end" font-size="10" fill="#334155">Telemetria + Tags</text>
+
+  <line x1="790" y1="300" x2="790" y2="266" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <text x="798" y="287" text-anchor="start" font-size="10" fill="#059669">Tools + JSON</text>
+
+  <line x1="534" y1="230" x2="496" y2="308" stroke="#059669" stroke-width="2.4" marker-end="url(#arrowGreen)"/>
+  <line x1="334" y1="318" x2="298" y2="352" stroke="#059669" stroke-width="2.4" marker-end="url(#arrowGreen)"/>
+</svg>

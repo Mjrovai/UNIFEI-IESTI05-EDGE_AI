@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtual Garden</title>
+<style>
+  :root {
+    --bg: #f4f6f1; --card: #fff; --ink: #1d2a1f; --muted: #66756a; --line: #dfe5da;
+    --ok: #2e9e4f; --warn: #e0a800; --alert: #d6372f; --accent: #2f6b45;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #12170f; --card: #1b2218; --ink: #e8efe4; --muted: #93a38f; --line: #2c3727;
+            --ok: #4cc171; --warn: #f0be2c; --alert: #ef5a52; --accent: #7fcf99; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+           padding: 14px 20px; border-bottom: 1px solid var(--line); background: var(--card); }
+  header h1 { margin: 0; font-size: 18px; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); }
+  .dot.on { background: var(--ok); } .dot.off { background: var(--alert); }
+  main { display: grid; gap: 16px; padding: 16px 20px 28px; max-width: 1700px; margin: 0 auto;
+         grid-template-columns: repeat(12, 1fr); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .card h2 { margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .04em;
+             text-transform: uppercase; color: var(--muted); }
+  .c3 { grid-column: span 3; } .c4 { grid-column: span 4; } .c5 { grid-column: span 5; } .c7 { grid-column: span 7; }
+  .c8 { grid-column: span 8; } .c12 { grid-column: span 12; }
+  @media (max-width: 1100px) { .c3, .c4, .c5, .c7, .c8 { grid-column: span 12; } }
+
+  /* status */
+  .status { display: flex; align-items: center; gap: 14px; }
+  .led { width: 54px; height: 54px; border-radius: 50%; flex: none; background: var(--muted);
+         box-shadow: 0 0 0 5px color-mix(in srgb, currentColor 18%, transparent); color: var(--muted); }
+  .led.l0 { background: var(--ok); color: var(--ok); }
+  .led.l1 { background: var(--warn); color: var(--warn); }
+  .led.l2 { background: var(--alert); color: var(--alert); }
+  .status .big { font-size: 22px; font-weight: 650; }
+  .status .sub { color: var(--muted); font-size: 13px; }
+  .codes { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; min-height: 26px; }
+  .chip { font-size: 12.5px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); }
+  .chip.alert { border-color: var(--alert); color: var(--alert); }
+  .chip.warn { border-color: var(--warn); color: var(--warn); }
+  .serialcard { grid-row: span 3; display: flex; flex-direction: column; min-height: 0; }
+  .serial { margin: 0; flex: 1 1 0; height: 0; min-height: 220px; overflow-y: auto; padding: 10px 12px; border-radius: 8px;
+            background: var(--bg); border: 1px solid var(--line); font-size: 12.5px; line-height: 1.5;
+            white-space: pre-wrap; word-break: break-word; }
+  @media (max-width: 1100px) { .serialcard { grid-row: auto; } .serial { flex: none; height: 220px; } }
+  .calls { margin-top: 8px; font-size: 12.5px; white-space: normal; }
+  .calls summary { cursor: pointer; color: var(--muted); }
+  .calls .call { margin: 8px 0 2px; font-weight: 600; word-break: break-word; }
+  .calls pre { margin: 4px 0 0; padding: 8px 10px; border-radius: 8px; background: var(--bg); border: 1px solid var(--line);
+               font: 12px/1.45 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; word-break: break-word;
+               max-height: 240px; overflow: auto; font-weight: 400; }
+  .calls pre.err { border-color: var(--alert); }
+  .chip.tool { background: color-mix(in srgb, var(--accent) 12%, transparent); border-color: transparent; color: var(--accent); }
+  .plants { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+  .plants span { font-size: 13px; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--line); color: var(--muted); }
+  .plants span.sel { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+
+  /* readings */
+  .grid4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .metric .v { font-size: 26px; font-weight: 650; }
+  .metric .v small { font-size: 14px; font-weight: 500; color: var(--muted); }
+  .metric .k { font-size: 12.5px; color: var(--muted); }
+  .metric .lim { font-size: 12px; color: var(--muted); }
+  .metric.bad .v { color: var(--alert); }
+
+  /* charts */
+  svg.chart { width: 100%; height: 120px; display: block; }
+  .chart-title { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin: 6px 0 2px; }
+  .empty { color: var(--muted); font-size: 13px; padding: 8px 0; }
+
+  .perf { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  @media (max-width: 860px) { .perf { grid-template-columns: repeat(2, 1fr); } }
+
+  /* chat */
+  .chat-log { max-height: 340px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; margin-bottom: 12px; }
+  .msg { max-width: 92%; padding: 9px 12px; border-radius: 12px; white-space: pre-wrap; }
+  .msg.me { align-self: flex-end; background: var(--accent); color: #fff; }
+  .msg.bot { align-self: flex-start; background: color-mix(in srgb, var(--muted) 14%, transparent); }
+  .msg .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; font-size: 12px; color: var(--muted); align-items: center; }
+  .msg.err { border: 1px solid var(--alert); }
+  form.ask { display: flex; gap: 8px; }
+  form.ask input { flex: 1; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line);
+                   background: var(--bg); color: var(--ink); font: inherit; }
+  button { padding: 10px 16px; border-radius: 8px; border: 0; background: var(--accent); color: #fff;
+           font: inherit; font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .55; cursor: wait; }
+  button.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); padding: 6px 11px; font-weight: 500; font-size: 13px; }
+  .suggest { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+
+  /* history table */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🌿 Virtual Garden</h1>
+  <div class="pill">
+    <span class="dot" id="llmDot"></span><span id="llmTxt">model…</span>
+    <span>·</span><span id="age">no reading yet</span>
+  </div>
+</header>
+
+<main>
+  <section class="card c3">
+    <h2>Plant status</h2>
+    <div class="status">
+      <div class="led" id="led"></div>
+      <div>
+        <div class="big" id="levelTxt">Waiting for the first reading…</div>
+        <div class="sub" id="plantName"></div>
+      </div>
+    </div>
+    <div class="codes" id="codes"></div>
+    <div class="plants" id="plants"></div>
+  </section>
+
+  <section class="card c4">
+    <h2>Sensors</h2>
+    <div class="grid4" style="grid-template-columns: repeat(4, 1fr);" id="metrics">
+      <div class="metric" id="mTemp"><div class="k">Temperature</div><div class="v">–</div><div class="lim"></div></div>
+      <div class="metric" id="mSoil"><div class="k">Soil (simulated)</div><div class="v">–</div><div class="lim"></div></div>
+      <div class="metric" id="mLight"><div class="k">Light</div><div class="v">–</div><div class="lim"></div></div>
+      <div class="metric" id="mAir"><div class="k">Air humidity</div><div class="v">–</div><div class="lim">logged only, no alert</div></div>
+    </div>
+    <div class="chart-title"><span>Temperature (°C)</span><span id="tTemp"></span></div>
+    <svg class="chart" id="cTemp" viewBox="0 0 600 120" preserveAspectRatio="none"></svg>
+    <div class="chart-title"><span>Soil, simulated (%)</span><span id="tSoil"></span></div>
+    <svg class="chart" id="cSoil" viewBox="0 0 600 120" preserveAspectRatio="none"></svg>
+  </section>
+
+  <section class="card c5 serialcard">
+    <h2>Serial monitor <span style="font-weight:400">(rebuilt from the readings the MCU sends)</span></h2>
+    <pre class="serial" id="serial">Waiting for the first reading…</pre>
+  </section>
+
+  <section class="card c7">
+    <h2>Performance</h2>
+    <div class="perf" id="perf">
+      <div class="metric"><div class="k">Last answer</div><div class="v" id="pLat">–</div><div class="lim" id="pLatSub"></div></div>
+      <div class="metric"><div class="k">Prompt speed</div><div class="v" id="pPrompt">–</div><div class="lim" id="pPromptSub"></div></div>
+      <div class="metric"><div class="k">Generation speed</div><div class="v" id="pGen">–</div><div class="lim" id="pGenSub"></div></div>
+      <div class="metric"><div class="k">Memory</div><div class="v" id="pMem">–</div><div class="lim" id="pMemSub"></div></div>
+      <div class="metric"><div class="k">Board temperature</div><div class="v" id="pTemp">–</div><div class="lim" id="pTempSub"></div></div>
+    </div>
+  </section>
+
+  <section class="card c7">
+    <h2>Ask the garden assistant</h2>
+    <div class="suggest" id="suggest"></div>
+    <div class="chat-log" id="log"></div>
+    <form class="ask" id="askForm">
+      <input id="q" autocomplete="off" placeholder="e.g. Should I water my plant today?" maxlength="300">
+      <button id="send" type="submit">Ask</button>
+    </form>
+  </section>
+
+  <section class="card c12">
+    <h2>Command history</h2>
+    <div id="asks"><div class="empty">No questions yet.</div></div>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const LABEL = {
+  soil_dry: "Soil too dry", temp_damage_cold: "Cold damage", too_cold: "Too cold",
+  too_hot: "Too hot", too_dark: "Too dark", too_bright: "Too much light (direct sun)",
+  light_unknown: "Light unknown",
+};
+const LEVEL = ["All good", "Needs attention", "Alert"];
+const ATTENTION = new Set(["too_cold", "too_hot", "too_dark", "light_unknown"]);
+
+async function getJSON(url) {
+  const r = await fetch(url, { cache: "no-store" });
+  if (!r.ok) throw new Error(url + " → HTTP " + r.status);
+  return r.json();
+}
+function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+function ago(s) { return s < 90 ? s + " s" : Math.round(s / 60) + " min"; }
+
+/* ---------- live state ---------- */
+function setMetric(id, value, unit, limit, bad) {
+  const m = $(id);
+  m.classList.toggle("bad", !!bad);
+  m.querySelector(".v").innerHTML = value + (unit ? " <small>" + unit + "</small>" : "");
+  if (limit != null) m.querySelector(".lim").textContent = limit;
+}
+
+function renderState(s) {
+  if (!s.ready) {
+    $("plants").innerHTML = (s.plants || []).map((p) => "<span>" + esc(p.name) + "</span>").join("");
+    return;
+  }
+  const r = s.reading, p = s.plant, t = p.temperature;
+  $("led").className = "led l" + s.level;
+  $("levelTxt").textContent = LEVEL[s.level] || "?";
+  $("plantName").textContent = p.name + " · button D3 changes the plant";
+  $("age").textContent = "last reading " + ago(s.age_s) + " ago";
+  $("codes").innerHTML = s.codes.length
+    ? s.codes.map((c) => '<span class="chip ' + (ATTENTION.has(c) ? "warn" : "alert") + '">' + esc(LABEL[c] || c) + "</span>").join("")
+    : '<span class="chip">no active alerts</span>';
+  $("plants").innerHTML = s.plants.map((x) => '<span class="' + (x.id === p.id ? "sel" : "") + '">' + esc(x.name) + "</span>").join("");
+
+  setMetric("mTemp", r.temp_c, "°C", "comfort " + t.comfort_min_c + "–" + t.comfort_max_c + " °C",
+            r.temp_c < t.comfort_min_c || r.temp_c > t.comfort_max_c);
+  setMetric("mSoil", r.soil_pct, "%", "needs ≥ " + p.soil_min_pct + " %", r.soil_pct < p.soil_min_pct);
+  setMetric("mLight", r.light || "?", "", "ADC " + r.ldr_adc + " · ideal " + p.light_min + "–" + p.light_max,
+            s.codes.includes("too_bright") || s.codes.includes("too_dark"));
+  setMetric("mAir", r.air_humidity_pct, "%", null, false);
+}
+
+/* ---------- charts (plain SVG, no library) ---------- */
+function drawChart(svgId, labelId, pts, key, opts) {
+  const svg = $(svgId), W = 600, H = 120, pad = 6;
+  const vals = pts.map((p) => p[key]);
+  if (vals.length < 2) { svg.innerHTML = ""; $(labelId).textContent = "collecting…"; return; }
+  let lo = Math.min(...vals, opts.min ?? Infinity), hi = Math.max(...vals, opts.max ?? -Infinity);
+  if (hi - lo < 1) { hi += 1; lo -= 1; }
+  const x = (i) => pad + (i / (vals.length - 1)) * (W - 2 * pad);
+  const y = (v) => H - pad - ((v - lo) / (hi - lo)) * (H - 2 * pad);
+  let out = "";
+  if (opts.band) {                                   // comfort range of the selected plant
+    const [a, b] = opts.band;
+    out += '<rect x="0" y="' + y(Math.min(b, hi)) + '" width="' + W + '" height="' +
+           Math.max(0, y(Math.max(a, lo)) - y(Math.min(b, hi))) + '" fill="var(--ok)" opacity=".12"/>';
+  }
+  if (opts.line != null && opts.line >= lo && opts.line <= hi)
+    out += '<line x1="0" x2="' + W + '" y1="' + y(opts.line) + '" y2="' + y(opts.line) +
+           '" stroke="var(--alert)" stroke-dasharray="4 4" opacity=".7"/>';
+  out += '<polyline fill="none" stroke="var(--accent)" stroke-width="2" vector-effect="non-scaling-stroke" points="' +
+         vals.map((v, i) => x(i).toFixed(1) + "," + y(v).toFixed(1)).join(" ") + '"/>';
+  svg.innerHTML = out;
+  const mins = Math.round((pts[pts.length - 1].t - pts[0].t) / 60);
+  $(labelId).textContent = "last " + (mins || "<1") + " min · " + lo.toFixed(0) + "–" + hi.toFixed(0);
+}
+
+let lastState = null;
+async function refresh() {
+  try {
+    const [s, h] = await Promise.all([getJSON("/api/state"), getJSON("/api/history?n=240")]);
+    lastState = s; renderState(s);
+    const pid = s.ready ? s.plant.id : null;
+    const pts = h.filter((p) => p.plant === pid);   // only the plant being shown
+    const t = s.ready ? s.plant.temperature : null;
+    drawChart("cTemp", "tTemp", pts, "temp_c", t ? { band: [t.comfort_min_c, t.comfort_max_c], line: t.damage_c } : {});
+    drawChart("cSoil", "tSoil", pts, "soil_pct", { min: 0, max: 100, line: s.ready ? s.plant.soil_min_pct : null });
+  } catch (e) { $("age").textContent = "app not reachable"; }
+}
+
+async function refreshSerial() {
+  try {
+    const lines = await getJSON("/api/serial");
+    if (!lines.length) return;
+    const el = $("serial"), atEnd = el.scrollTop + el.clientHeight >= el.scrollHeight - 8;
+    el.textContent = lines.map((l) => l.text).join("\n");
+    if (atEnd) el.scrollTop = el.scrollHeight;
+  } catch (e) { /* keeps the last lines */ }
+}
+
+async function refreshLLM() {
+  try {
+    const h = await getJSON("/healthz");
+    const ok = h.llm && h.llm.status === "ok";
+    const w = h.warmup && h.warmup.state;
+    const warming = ok && (w === "waiting" || w === "running");   // reading the fixed prompt (~2 min)
+    $("llmDot").className = "dot " + (ok && !warming ? "on" : "off");
+    $("llmTxt").textContent = !ok ? "model loading…" : warming ? "warming up the model…" : "model ready";
+  } catch (e) {
+    $("llmDot").className = "dot off"; $("llmTxt").textContent = "model offline";
+  }
+}
+
+/* ---------- performance ---------- */
+function setPerf(id, value, unit, sub) {
+  $(id).innerHTML = value + (unit ? " <small>" + unit + "</small>" : "");
+  $(id + "Sub").textContent = sub || "";
+}
+async function refreshMetrics() {
+  try {
+    const m = await getJSON("/api/metrics"), a = m.agent, b = m.board, t = a.last_timings;
+    const dash = (v) => (v == null ? "–" : v);
+    setPerf("pLat", a.last_latency_ms == null ? "–" : (a.last_latency_ms / 1000).toFixed(1), "s",
+            a.answers ? "average " + (a.avg_latency_ms / 1000).toFixed(1) + " s · " + a.answers + " answer(s)" : "ask something");
+    setPerf("pPrompt", dash(t && t.prompt_tok_s), "tok/s",
+            t ? t.prompt_tokens + " tokens read" + (t.cached_tokens ? " · " + t.cached_tokens + " from cache" : "") : "");
+    setPerf("pGen", dash(t && t.gen_tok_s), "tok/s", t ? t.gen_tokens + " tokens written" : "");
+    setPerf("pMem", b.memory ? (b.memory.used_mb / 1024).toFixed(1) : "–", "GB",
+            b.memory ? "of " + (b.memory.total_mb / 1024).toFixed(1) + " GB" : "");
+    setPerf("pTemp", dash(b.temp_c), "°C", b.load_1min != null ? "CPU load " + b.load_1min : "");
+  } catch (e) { /* keeps the last values */ }
+}
+
+/* ---------- chat ---------- */
+const SUGGESTIONS = ["How is my plant?", "Should I water my plant today?",
+                     "Is it too dark for this plant?", "Water my plant"];
+$("suggest").innerHTML = SUGGESTIONS.map((q) => '<button type="button" class="ghost">' + esc(q) + "</button>").join("");
+$("suggest").addEventListener("click", (e) => {
+  if (e.target.tagName === "BUTTON") { $("q").value = e.target.textContent; $("askForm").requestSubmit(); }
+});
+
+/* What each tool was called with and what it returned (shown under the answer and in the history). */
+function callsHtml(calls) {
+  if (!calls || !calls.length) return "";
+  return '<details class="calls"><summary>Tool details (' + calls.length + ")</summary>" + calls.map((c) =>
+    '<div class="call">' + esc(c.name) + "(" + esc(JSON.stringify(c.args || {})) + ")</div>" +
+    '<pre class="' + (c.result && c.result.error ? "err" : "") + '">' + esc(JSON.stringify(c.result, null, 2)) + "</pre>").join("") +
+    "</details>";
+}
+
+function addMsg(cls, html) {
+  const d = document.createElement("div");
+  d.className = "msg " + cls; d.innerHTML = html;
+  $("log").appendChild(d); $("log").scrollTop = $("log").scrollHeight;
+  return d;
+}
+
+$("askForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const q = $("q").value.trim();
+  if (!q) return;
+  $("q").value = ""; $("send").disabled = true;
+  addMsg("me", esc(q));
+  const wait = addMsg("bot", "Thinking… <span id='sec'>0</span> s");
+  const t0 = Date.now();
+  const timer = setInterval(() => { const el = $("sec"); if (el) el.textContent = Math.round((Date.now() - t0) / 1000); }, 500);
+  try {
+    const r = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" },
+                                        body: JSON.stringify({ question: q }) });
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || "HTTP " + r.status);
+    const tools = (j.tools || []).map((t) => '<span class="chip tool">' + esc(t.name) + "</span>").join("");
+    wait.innerHTML = esc(j.answer || "(empty answer)") +
+      '<div class="meta">' + (tools || "<span>no tool used</span>") +
+      "<span>· " + (j.latency_ms / 1000).toFixed(1) + " s · " + j.steps + " step(s)</span></div>" + callsHtml(j.tools);
+    if (j.error) wait.classList.add("err");
+    refresh();                       // a tool may have watered the plant
+  } catch (err) {
+    wait.classList.add("err"); wait.textContent = "Request failed: " + err.message;
+  } finally {
+    clearInterval(timer); $("send").disabled = false; refreshAsks(); refreshMetrics();
+  }
+});
+
+/* ---------- command history ---------- */
+async function refreshAsks() {
+  try {
+    const a = (await getJSON("/api/asks")).slice().reverse();
+    if (!a.length) return;
+    $("asks").innerHTML = "<table><tr><th>Time</th><th>Question</th><th>Tools</th><th>Latency</th></tr>" +
+      a.slice(0, 15).map((x) =>
+        "<tr><td>" + new Date(x.t * 1000).toLocaleTimeString() + "</td><td>" + esc(x.question) + "</td><td>" +
+        (x.tools.length ? esc(x.tools.join(", ")) : "–") + callsHtml(x.calls) + "</td><td>" + (x.latency_ms / 1000).toFixed(1) + " s</td></tr>").join("") +
+      "</table>";
+  } catch (e) { /* the table keeps its last content */ }
+}
+
+refresh(); refreshLLM(); refreshAsks(); refreshMetrics(); refreshSerial();
+setInterval(refreshSerial, 3000);
+setInterval(refresh, 5000);        // sensors change every 30 s; 5 s keeps the page lively
+setInterval(refreshLLM, 15000);
+setInterval(refreshMetrics, 10000);
+</script>
+</body>
+</html>

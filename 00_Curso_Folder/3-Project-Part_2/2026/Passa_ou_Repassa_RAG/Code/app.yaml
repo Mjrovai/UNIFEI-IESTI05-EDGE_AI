@@ -1,0 +1,5 @@
+name: passa_ou_repassa_rag
+description: Quiz show com RAG local, controle físico pela UNO Q e interface web.
+icon: "🎮"
+ports:
+  - 8080

@@ -1,0 +1,178 @@
+# =============================================================================
+# Verdant - Smart Greenhouse Assistant
+# Central configuration. Every tunable parameter of the system lives here.
+#
+# Format note: this file is parsed by a small purpose-built loader
+# (python/utils.py: load_config) so the App has ZERO third-party Python
+# dependencies and starts even when pip cannot reach the network.
+# Supported syntax: nested maps by 2-space indentation, scalar lists ("- item"),
+# comments (#), quoted or bare strings, ints, floats, booleans and null.
+# =============================================================================
+
+app:
+  name: Verdant
+  version: 1.0.0
+  log_level: INFO
+  # IANA zone used for photoperiod and report timestamps.
+  timezone: America/Sao_Paulo
+
+# -----------------------------------------------------------------------------
+# Small Language Model served by llama.cpp on the UNO Q MPU
+# -----------------------------------------------------------------------------
+llm:
+  base_url: http://127.0.0.1:8080
+  model: Qwen3.5-0.8B-Q8_0.gguf
+  request_timeout_s: 90
+  # One repair attempt, then the deterministic fallback policy takes over.
+  max_retries: 1
+  temperature: 0.15
+  top_p: 0.9
+  # Prompt length dominates latency on the UNO Q: keep these tight.
+  # 140 tokens caber sem truncar os 10 campos do JSON e corta ~40% da latencia
+  # observada com 220 (o 0.8B tende a divagar no campo "advice").
+  max_tokens_decision: 140
+  max_tokens_chat: 260
+  context_window: 2048
+  # llama-server is started with: --reasoning off --reasoning-budget 0
+  reasoning: false
+  circuit_breaker:
+    failures: 3
+    cooldown_s: 60
+
+# -----------------------------------------------------------------------------
+# Control loop
+# -----------------------------------------------------------------------------
+control:
+  sample_period_s: 2
+  # Proactive SLM call cadence when nothing changed.
+  decision_period_s: 60
+  # Hard floor between two SLM calls (protects the MPU from prompt storms).
+  min_decision_interval_s: 20
+  # A command older than this stops overriding the MCU local safety policy.
+  notify_mcu_ttl_s: 30
+  # Barometric tendency: compare the current reading with one taken at least
+  # pressure_min_age_s ago, preferring the sample closest to pressure_reference_s.
+  # 1800 s (30 min) is the operational target; in a 20-minute demo the trend
+  # simply reports "unknown" until enough history exists.
+  pressure_reference_s: 1800
+  pressure_min_age_s: 600
+  active_plant: tomato
+  guard:
+    # Cross-validation between the two temperature sources.
+    temp_disagreement_c: 1.5
+    rh_disagreement_pct: 8.0
+    # A sensor stream older than this is considered stale.
+    stale_sensor_s: 15
+
+# -----------------------------------------------------------------------------
+# Actuators (simulated with LEDs - explicitly allowed by the assignment)
+# -----------------------------------------------------------------------------
+actuators:
+  pump:
+    pin: D5
+    colour: green
+    max_minutes_per_hour: 20
+    min_on_minutes: 1
+    max_on_minutes: 15
+  fan:
+    pin: D6
+    colour: amber
+    max_pct: 100
+  light:
+    # Fotoperiodo 0-24 = sempre dentro da janela. Escolha para a DEMONSTRACAO:
+    # o container do App Lab roda em UTC e o fuso nao acompanha o host, entao
+    # uma janela 6-22 deixaria a luz apagada durante a gravacao noturna.
+    pin: D9
+    colour: blue
+    photoperiod_start_h: 0
+    photoperiod_end_h: 24
+
+# -----------------------------------------------------------------------------
+# Local safety policy - mirrored on the MCU so it survives an MPU crash
+# -----------------------------------------------------------------------------
+safety:
+  pump_rh_below: 35.0
+  pump_vpd_above: 1.6
+  fan_temp_above: 30.0
+  heat_alert_c: 34.0
+  humidity_alert_pct: 85.0
+  cold_alert_c: 12.0
+  # Consecutive samples outside the band before acting (hysteresis).
+  confirm_samples: 3
+
+# -----------------------------------------------------------------------------
+# Plant profiles - target bands used by both the prompt and the fallback policy
+# -----------------------------------------------------------------------------
+plants:
+  tomato:
+    label: Tomate
+    vpd_min: 0.5
+    vpd_max: 1.2
+    temp_min: 18.0
+    temp_max: 27.0
+    rh_min: 60.0
+    rh_max: 75.0
+  basil:
+    label: Manjericao
+    vpd_min: 0.4
+    vpd_max: 0.9
+    temp_min: 20.0
+    temp_max: 28.0
+    rh_min: 55.0
+    rh_max: 70.0
+  lettuce:
+    label: Alface
+    vpd_min: 0.3
+    vpd_max: 0.8
+    temp_min: 15.0
+    temp_max: 22.0
+    rh_min: 60.0
+    rh_max: 80.0
+
+# -----------------------------------------------------------------------------
+# Retrieval-Augmented Generation over local care sheets
+# BM25 (lexical) by default: one model server can then serve generation only.
+# -----------------------------------------------------------------------------
+rag:
+  knowledge_dir: data/knowledge
+  # bm25 (default, no extra process) | embeddings (needs a second server)
+  backend: bm25
+  top_k: 3
+  min_score: 1.0
+  chunk_chars: 700
+  enabled: true
+
+# -----------------------------------------------------------------------------
+# Persistence
+# -----------------------------------------------------------------------------
+storage:
+  data_dir: data
+  telemetry_csv: data/telemetry.csv
+  decisions_jsonl: data/decisions.jsonl
+  metrics_jsonl: data/metrics.jsonl
+  max_telemetry_rows: 20000
+
+# -----------------------------------------------------------------------------
+# Extensao opcional: visao (webcam + modelo multimodal)
+#
+# Desligada por padrao DE PROPOSITO. Visao exige um segundo GGUF com projetor
+# (mmproj) e uma segunda instancia do llama-server: no UNO Q de 4 GB isso disputa
+# memoria com o modelo de controle. O laco de controle nunca chama este modulo;
+# apenas o botao "olhar a planta" do dashboard o utiliza. Se a camera ou o
+# servidor de visao nao existirem, a funcao devolve available=false e o resto do
+# sistema continua funcionando (o mesmo vale para a demo).
+# -----------------------------------------------------------------------------
+vision:
+  enabled: false
+  base_url: http://127.0.0.1:8081
+  model: Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf
+  capture_command: fswebcam -q -r 640x480 --jpeg 85 -
+  max_tokens: 120
+  timeout_s: 90
+
+# -----------------------------------------------------------------------------
+# Web dashboard (served by the arduino:web_ui brick)
+# -----------------------------------------------------------------------------
+web:
+  refresh_ms: 2000
+  history_points: 240

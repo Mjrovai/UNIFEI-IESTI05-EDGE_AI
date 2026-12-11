@@ -1,0 +1,56 @@
+{
+  "utc": "2026-12-10T14:45:47.951700+00:00",
+  "scope": "isolated client in live UNO Q container; actual llama-server not stopped; no physical actuator commands",
+  "input": {
+    "gas_index": 105,
+    "distance_cm": 8.0,
+    "echo_ok": true
+  },
+  "assessment": {
+    "severity": "high",
+    "led_state": "critical",
+    "buzzer_active": true,
+    "report": "Risco critico detectado (indice MQ-2=105, distancia informada=8.0 cm). Fallback deterministico (HTTPConnectionPool(host='127.0.0.1', port=1): Max retries exceeded with url: /v1/chat/completions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff9fe28e10>: Failed to establish a new connection: [Errno 111] Connection refused')))."
+  },
+  "metrics": {
+    "latency_sec": 0.014,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "prefill_tok_per_sec": 0.0,
+    "gen_tok_per_sec": 0.0,
+    "tokens_per_sec": 0.0,
+    "tool_calls_count": 0,
+    "slm_tool_calls": [],
+    "slm_tools_matched": false,
+    "slm_raw_decision": null,
+    "slm_raw_matched": false,
+    "guardrail_overrode": true,
+    "attempts": 2,
+    "used_fallback": true,
+    "fallback_reason": "HTTPConnectionPool(host='127.0.0.1', port=1): Max retries exceeded with url: /v1/chat/completions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff9fe28e10>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+    "endpoint_used": "http://127.0.0.1:1/v1"
+  },
+  "advisory_calls": [
+    [
+      "led",
+      "critical"
+    ],
+    [
+      "buzzer",
+      true
+    ],
+    [
+      "led",
+      "critical"
+    ],
+    [
+      "buzzer",
+      true
+    ]
+  ],
+  "reactive_before": true,
+  "reactive_after": true,
+  "polls_before": 6328,
+  "polls_after": 6331,
+  "passed": true
+}

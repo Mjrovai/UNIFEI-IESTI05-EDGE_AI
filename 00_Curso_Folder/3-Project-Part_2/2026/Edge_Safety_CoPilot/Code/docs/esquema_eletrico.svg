@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="610" viewBox="0 0 900 610" font-family="DejaVu Sans, sans-serif">
+<rect width="900" height="610" fill="white"/>
+<text x="450" y="30" font-size="20" font-weight="bold" text-anchor="middle" fill="#17365d">Esquema elétrico — Arduino UNO Q</text>
+<text x="450" y="52" font-size="13" text-anchor="middle" fill="#475569">Redes de alimentação comuns • GPIO 3,3 V • ligação simples do buzzer</text>
+<rect x="20" y="75" width="420" height="190" rx="5" fill="#f4f8fc" stroke="#9bb4cb"/>
+<text x="34" y="98" font-size="15" text-anchor="start" fill="#22354b">1. MQ-2 — saída analógica</text>
+<text x="34" y="122" font-size="12" text-anchor="start" fill="#22354b">VCC → 5V; GND → GND</text>
+<text x="34" y="158" font-size="13" text-anchor="start" fill="#22354b">AO</text>
+<path d="M84 154 L110 154" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M110 154 L122 154" fill="none" stroke="#283b50" stroke-width="2"/>
+<rect x="122" y="148" width="62" height="12" fill="white" stroke="#283b50" stroke-width="2"/>
+<path d="M184 154 L196 154" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="153" y="142" font-size="12" text-anchor="middle" fill="#22354b">R1 4,7 kΩ</text>
+<path d="M196 154 L370 154" fill="none" stroke="#283b50" stroke-width="2"/>
+<circle cx="230" cy="154" r="3.5" fill="#283b50"/>
+<text x="375" y="159" font-size="14" text-anchor="start" fill="#22354b">A0</text>
+<text x="265" y="144" font-size="11" text-anchor="start" fill="#22354b">≤ 2,5 V</text>
+<path d="M230 154 L230 174" fill="none" stroke="#283b50" stroke-width="2"/>
+<rect x="224" y="174" width="12" height="42" fill="white" stroke="#283b50" stroke-width="2"/>
+<text x="244" y="198" font-size="12" text-anchor="start" fill="#22354b">R2 4,7 kΩ</text>
+<path d="M230 216 L230 226" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M230 226 L230 234" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M218 234 L242 234" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M222 238 L238 238" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M226 242 L234 242" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="248" y="239" font-size="11" text-anchor="start" fill="#22354b">GND</text>
+<rect x="460" y="75" width="420" height="190" rx="5" fill="#f4f8fc" stroke="#9bb4cb"/>
+<text x="474" y="98" font-size="15" text-anchor="start" fill="#22354b">2. HC-SR04 — retorno ECHO</text>
+<text x="474" y="122" font-size="12" text-anchor="start" fill="#22354b">VCC → 5V; GND → GND</text>
+<text x="474" y="158" font-size="13" text-anchor="start" fill="#22354b">ECHO</text>
+<path d="M524 154 L550 154" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M550 154 L562 154" fill="none" stroke="#283b50" stroke-width="2"/>
+<rect x="562" y="148" width="62" height="12" fill="white" stroke="#283b50" stroke-width="2"/>
+<path d="M624 154 L636 154" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="593" y="142" font-size="12" text-anchor="middle" fill="#22354b">R3 4,7 kΩ</text>
+<path d="M636 154 L810 154" fill="none" stroke="#283b50" stroke-width="2"/>
+<circle cx="670" cy="154" r="3.5" fill="#283b50"/>
+<text x="815" y="159" font-size="14" text-anchor="start" fill="#22354b">D7</text>
+<text x="705" y="144" font-size="11" text-anchor="start" fill="#22354b">≤ 2,5 V</text>
+<path d="M670 154 L670 174" fill="none" stroke="#283b50" stroke-width="2"/>
+<rect x="664" y="174" width="12" height="42" fill="white" stroke="#283b50" stroke-width="2"/>
+<text x="684" y="198" font-size="12" text-anchor="start" fill="#22354b">R4 4,7 kΩ</text>
+<path d="M670 216 L670 226" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M670 226 L670 234" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M658 234 L682 234" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M662 238 L678 238" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M666 242 L674 242" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="688" y="239" font-size="11" text-anchor="start" fill="#22354b">GND</text>
+<rect x="20" y="280" width="420" height="122" rx="5" fill="#f4f8fc" stroke="#9bb4cb"/>
+<text x="34" y="304" font-size="15" text-anchor="start" fill="#22354b">3. HC-SR04 — disparo</text>
+<text x="35" y="351" font-size="14" text-anchor="start" fill="#22354b">D6</text>
+<path d="M65 346 L325 346" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="330" y="351" font-size="14" text-anchor="start" fill="#22354b">TRIG</text>
+<text x="178" y="336" font-size="12" text-anchor="middle" fill="#22354b">pulso 3,3 V / 12 µs</text>
+<rect x="460" y="280" width="420" height="122" rx="5" fill="#f4f8fc" stroke="#9bb4cb"/>
+<text x="474" y="304" font-size="15" text-anchor="start" fill="#22354b">4. LED azul</text>
+<text x="475" y="351" font-size="14" text-anchor="start" fill="#22354b">D4</text>
+<path d="M520 346 L532 346" fill="none" stroke="#283b50" stroke-width="2"/>
+<rect x="532" y="340" width="62" height="12" fill="white" stroke="#283b50" stroke-width="2"/>
+<path d="M594 346 L606 346" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="563" y="334" font-size="12" text-anchor="middle" fill="#22354b">R5 4,7 kΩ</text>
+<path d="M606 346 L650 346" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M650 334 L674 346 L650 358 Z M674 334 V358 M657 329 l12 -12 m-4 12 l12 -12" fill="none" stroke="#2563eb" stroke-width="2"/>
+<path d="M674 346 L760 346" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M760 346 L760 354" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M748 354 L772 354" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M752 358 L768 358" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M756 362 L764 362" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="778" y="359" font-size="11" text-anchor="start" fill="#22354b">GND</text>
+<text x="662" y="384" font-size="11" text-anchor="middle" fill="#22354b">A → K</text>
+<rect x="20" y="417" width="420" height="122" rx="5" fill="#f4f8fc" stroke="#9bb4cb"/>
+<text x="34" y="441" font-size="15" text-anchor="start" fill="#22354b">5. LED vermelho</text>
+<text x="35" y="488" font-size="14" text-anchor="start" fill="#22354b">D5</text>
+<path d="M80 483 L92 483" fill="none" stroke="#283b50" stroke-width="2"/>
+<rect x="92" y="477" width="62" height="12" fill="white" stroke="#283b50" stroke-width="2"/>
+<path d="M154 483 L166 483" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="123" y="471" font-size="12" text-anchor="middle" fill="#22354b">R6 4,7 kΩ</text>
+<path d="M166 483 L210 483" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M210 471 L234 483 L210 495 Z M234 471 V495 M217 466 l12 -12 m-4 12 l12 -12" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M234 483 L320 483" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M320 483 L320 491" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M308 491 L332 491" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M312 495 L328 495" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M316 499 L324 499" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="338" y="496" font-size="11" text-anchor="start" fill="#22354b">GND</text>
+<text x="222" y="521" font-size="11" text-anchor="middle" fill="#22354b">A → K</text>
+<rect x="460" y="417" width="420" height="122" rx="5" fill="#f4f8fc" stroke="#9bb4cb"/>
+<text x="474" y="441" font-size="15" text-anchor="start" fill="#22354b">6. Buzzer passivo</text>
+<text x="475" y="488" font-size="14" text-anchor="start" fill="#22354b">D9</text>
+<path d="M520 483 L532 483" fill="none" stroke="#283b50" stroke-width="2"/>
+<rect x="532" y="477" width="62" height="12" fill="white" stroke="#283b50" stroke-width="2"/>
+<path d="M594 483 L606 483" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="563" y="471" font-size="12" text-anchor="middle" fill="#22354b">R7 1 kΩ</text>
+<path d="M606 483 L640 483" fill="none" stroke="#283b50" stroke-width="2"/>
+<circle cx="665" cy="483" r="24" fill="white" stroke="#283b50" stroke-width="2"/>
+<text x="653" y="479" font-size="12" text-anchor="start" fill="#22354b">+</text>
+<text x="678" y="479" font-size="12" text-anchor="start" fill="#22354b">−</text>
+<text x="665" y="495" font-size="12" text-anchor="middle" fill="#22354b">BZ</text>
+<path d="M689 483 L760 483" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M760 483 L760 491" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M748 491 L772 491" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M752 495 L768 495" fill="none" stroke="#283b50" stroke-width="2"/>
+<path d="M756 499 L764 499" fill="none" stroke="#283b50" stroke-width="2"/>
+<text x="778" y="496" font-size="11" text-anchor="start" fill="#22354b">GND</text>
+<text x="450" y="564" font-size="12" text-anchor="middle" fill="#22354b">Todos os símbolos GND correspondem ao mesmo barramento. VCC dos dois sensores: 5 V da placa.</text>
+<text x="450" y="585" font-size="11" text-anchor="middle" fill="#22354b">Esquema das conexões da bancada; consultar as especificações técnicas.</text>
+</svg>

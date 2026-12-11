@@ -1,0 +1,6 @@
+# Logs e arquivos gerados na execução
+data/*
+!data/.gitkeep
+knowledge/care_guide.db
+__pycache__/
+*.pyc

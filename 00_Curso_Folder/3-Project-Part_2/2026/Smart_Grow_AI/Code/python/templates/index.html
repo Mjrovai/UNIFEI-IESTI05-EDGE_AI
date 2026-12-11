@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Grow AI</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101913;
+    color: #e8f1eb;
+    margin: 0;
+    padding: 24px;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1 {
+    color: #80d49b;
+    margin-bottom: 5px;
+}
+
+h2 { font-size: 18px; }
+
+.subtitle {
+    color: #9cb4a5;
+    margin-bottom: 25px;
+}
+
+.panel {
+    background: #1a2920;
+    border: 1px solid #314639;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 12px;
+}
+
+.value {
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.label { color: #a6b8ad; }
+
+select {
+    padding: 12px;
+    border: 1px solid #476652;
+    border-radius: 7px;
+    background: #243b2d;
+    color: white;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.led {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin: 10px auto;
+    opacity: 0.18;
+}
+
+.on {
+    opacity: 1;
+    box-shadow: 0 0 16px currentColor;
+}
+
+.green { background: #31d36b; color: #31d36b; }
+.yellow { background: #f4c430; color: #f4c430; }
+.red { background: #ff5252; color: #ff5252; }
+
+.actuator { text-align: center; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #314639;
+    text-align: left;
+}
+
+.scroll { overflow-x: auto; }
+
+a { color: #80d49b; }
+
+#status {
+    color: #80d49b;
+    font-weight: bold;
+}
+
+footer {
+    color: #9cb4a5;
+    text-align: center;
+    font-size: 12px;
+    padding: 16px;
+}
+
+.reference {
+    color: #a6b8ad;
+    font-size: 14px;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #314639;
+    white-space: pre-line;
+}
+
+@media (max-width: 600px) {
+    body { padding: 12px; }
+    .value { font-size: 26px; }
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<h1>Smart Grow AI</h1>
+
+<p class="subtitle">
+    Monitor inteligente de cultivo |
+    Arduino UNO Q | Edge AI
+</p>
+
+<div class="panel">
+    <span class="label">Estado: </span>
+    <span id="status">Conectando...</span>
+
+    <h2>Espécie cultivada</h2>
+
+    <select id="plant">
+        <option value="Lettuce">Alface</option>
+        <option value="Tomato">Tomate</option>
+        <option value="Sunflower">Girassol</option>
+    </select>
+</div>
+
+<div class="grid">
+    <div class="panel">
+        <div class="label">Temperatura</div>
+        <div class="value" id="temperature">--</div>
+        <div class="reference" id="temp_ref">--</div>
+    </div>
+
+    <div class="panel">
+        <div class="label">Umidade do ar</div>
+        <div class="value" id="humidity">--</div>
+        <div class="reference" id="hum_ref">--</div>
+    </div>
+
+    <div class="panel">
+        <div class="label">Luminosidade relativa</div>
+        <div class="value" id="light">--</div>
+        <div class="reference" id="light_ref">--</div>
+    </div>
+</div>
+
+<div class="panel">
+    <h2>Controle dos atuadores</h2>
+
+    <div class="grid">
+        <div class="actuator">
+            <div id="green" class="led green"></div>
+            Normal
+        </div>
+
+        <div class="actuator">
+            <div id="yellow" class="led yellow"></div>
+            Iluminação
+        </div>
+
+        <div class="actuator">
+            <div id="red" class="led red"></div>
+            Ventilação
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <h2>Diagnóstico validado</h2>
+    <p id="summary">Aguardando análise...</p>
+
+    <h2>Explicação original da IA</h2>
+    <p id="reason">--</p>
+
+    <h2>Validação da decisão</h2>
+    <p id="validation">--</p>
+
+    <h2>Fontes recuperadas pelo RAG</h2>
+    <div id="sources">--</div>
+</div>
+
+<div class="panel">
+    <h2>Desempenho da inteligência artificial</h2>
+
+    <div class="grid">
+        <div>
+            <div class="label">Latência total</div>
+            <div class="value" id="latency">--</div>
+        </div>
+
+        <div>
+            <div class="label">Busca RAG</div>
+            <div class="value" id="retrieval">--</div>
+        </div>
+
+        <div>
+            <div class="label">Processamento do prompt</div>
+            <div class="value" id="prompt_speed">--</div>
+            <div class="label">tokens/s</div>
+        </div>
+
+        <div>
+            <div class="label">Geração da resposta</div>
+            <div class="value" id="speed">--</div>
+            <div class="label">tokens/s</div>
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <h2>Recursos do Arduino UNO Q</h2>
+
+    <div class="grid">
+        <div>
+            <div class="label">Memória RAM</div>
+            <div class="value" id="ram_percent">--</div>
+            <div class="reference" id="ram_detail">--</div>
+        </div>
+
+        <div>
+            <div class="label">Utilização da CPU</div>
+            <div class="value" id="cpu_percent">--</div>
+        </div>
+
+        <div>
+            <div class="label">Temperatura da CPU</div>
+            <div class="value" id="cpu_temp">--</div>
+        </div>
+
+        <div>
+            <div class="label">Memória swap</div>
+            <div class="value" id="swap_percent">--</div>
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <h2>Histórico de análises</h2>
+
+    <div class="scroll">
+        <table>
+            <thead>
+                <tr>
+                    <th>Horário</th>
+                    <th>Planta</th>
+                    <th>Temp.</th>
+                    <th>Umid.</th>
+                    <th>Luz</th>
+                    <th>Validação</th>
+                </tr>
+            </thead>
+
+            <tbody id="history"></tbody>
+        </table>
+    </div>
+</div>
+
+<footer>
+    Smart Grow AI — Processamento local com Qwen3.5 e RAG
+</footer>
+
+</main>
+
+<script>
+
+const el = id => document.getElementById(id);
+
+const names = {
+    Lettuce: "Alface",
+    Tomato: "Tomate",
+    Sunflower: "Girassol"
+};
+
+const validationNames = {
+    approved: "Aprovada",
+    corrected: "Corrigida"
+};
+
+function number(value, unit = "", digits = 1) {
+    return Number.isFinite(value)
+        ? value.toFixed(digits) + unit
+        : "--";
+}
+
+function led(id, active) {
+    el(id).classList.toggle("on", active === true);
+}
+
+async function post(url, body) {
+
+    const response = await fetch(url, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(body)
+    });
+
+    if (!response.ok) {
+        throw new Error("Falha ao enviar comando");
+    }
+}
+
+el("plant").addEventListener("change", async event => {
+    try {
+        await post("/api/plant", {
+            plant: event.target.value
+        });
+    } catch (error) {
+        el("status").textContent = error.message;
+        console.error(error);
+    }
+});
+
+async function update() {
+
+    try {
+
+        const response = await fetch("/api/state", {
+            cache: "no-store"
+        });
+
+        if (!response.ok) {
+            throw new Error("Sem conexão com a API");
+        }
+
+        const s = await response.json();
+        const r = s.result || {};
+        const sys = s.system || {};
+        const timings = r.timings || {};
+        const limits = s.limits || {};
+
+        // Estado geral e sensores
+
+        el("status").textContent = s.status || "--";
+
+        el("temperature").textContent =
+            number(s.temperature, " °C");
+
+        el("humidity").textContent =
+            number(s.humidity, "%");
+
+        el("light").textContent =
+            number(s.light, "%");
+
+        if (document.activeElement !== el("plant")) {
+            el("plant").value = s.plant;
+        }
+
+        // Limites da espécie
+
+        if (s.limits) {
+
+            el("temp_ref").textContent =
+                `Mínima: ${limits.temperature_min} °C\n` +
+                `Máxima: ${limits.temperature_max} °C`;
+
+            el("hum_ref").textContent =
+                `Mínima: ${limits.humidity_min}%\n` +
+                `Máxima: ${limits.humidity_max}%`;
+
+            el("light_ref").textContent =
+                `Mínima: ${limits.light_min}%`;
+
+            el("temperature").style.color =
+                s.temperature == null ? "" :
+                s.temperature < limits.temperature_min ||
+                s.temperature > limits.temperature_max
+                ? "#ff7272" : "#80d49b";
+
+            el("humidity").style.color =
+                s.humidity == null ? "" :
+                s.humidity < limits.humidity_min ||
+                s.humidity > limits.humidity_max
+                ? "#ff7272" : "#80d49b";
+
+            el("light").style.color =
+                s.light == null ? "" :
+                s.light < limits.light_min
+                ? "#f4c430" : "#80d49b";
+        }
+
+        // Atuadores
+
+        led("green", r.normal);
+        led("yellow", r.lighting);
+        led("red", r.ventilation);
+
+        // Diagnóstico
+
+        el("summary").textContent =
+            r.summary || "Aguardando análise...";
+
+        el("reason").textContent =
+            r.reason || "--";
+
+        el("validation").textContent =
+            validationNames[r.validation] || "--";
+
+        el("validation").style.color =
+            r.validation === "corrected"
+            ? "#f4c430" : "#80d49b";
+
+        // Desempenho da IA
+
+        el("latency").textContent =
+            number(r.total_latency_s, " s", 2);
+
+        el("retrieval").textContent =
+            number(r.retrieval_time_s, " s", 3);
+
+        el("speed").textContent =
+            number(timings.predicted_per_second, "", 2);
+
+        el("prompt_speed").textContent =
+            number(timings.prompt_per_second, "", 2);
+
+        // Recursos do Arduino UNO Q
+
+        el("ram_percent").textContent =
+            number(sys.ram_percent, "%");
+
+        el("cpu_percent").textContent =
+            number(sys.cpu_percent, "%");
+
+        el("cpu_temp").textContent =
+            number(sys.cpu_temp, " °C");
+
+        el("swap_percent").textContent =
+            number(sys.swap_percent, "%");
+
+        el("ram_detail").textContent =
+            Number.isFinite(sys.ram_used) &&
+            Number.isFinite(sys.ram_total)
+            ? `${sys.ram_used} / ${sys.ram_total} MiB`
+            : "--";
+
+        // Fontes RAG
+
+        el("sources").replaceChildren();
+
+        if (!(r.sources || []).length) {
+            el("sources").textContent = "--";
+        }
+
+        for (const source of r.sources || []) {
+
+            const p = document.createElement("p");
+
+            p.textContent =
+                source.source +
+                " — Similaridade: " +
+                number(source.score, "", 3);
+
+            el("sources").append(p);
+        }
+
+        // Histórico
+
+        el("history").replaceChildren();
+
+        for (const item of (s.history || []).slice(0, 10)) {
+
+            const row = document.createElement("tr");
+
+            const values = [
+                (item.time || "").replace("T", " "),
+                names[item.plant] || item.plant,
+                number(item.temperature, " °C"),
+                number(item.humidity, "%"),
+                number(item.light, "%"),
+                validationNames[item.validation] || "--"
+            ];
+
+            for (const value of values) {
+
+                const cell = document.createElement("td");
+                cell.textContent = value;
+                row.append(cell);
+            }
+
+            el("history").append(row);
+        }
+
+    } catch (error) {
+
+        el("status").textContent = "Erro de atualização";
+        console.error("Dashboard:", error);
+
+    } finally {
+
+        setTimeout(update, 1000);
+    }
+}
+
+update();
+
+</script>
+</body>
+</html>

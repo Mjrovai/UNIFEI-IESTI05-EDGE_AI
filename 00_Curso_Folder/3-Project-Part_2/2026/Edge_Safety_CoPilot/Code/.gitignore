@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Modelos pesados e bancos locais
+models/*.gguf
+*.gguf
+*.bin
+*.db
+
+# Logs e dados gerados em execucao
+data/*.csv
+data/*.json
+logs/
+*.log
+
+# Pacote de submissao
+dist/
+*.zip
+
+# Arquivos de sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ferramentas locais
+.pytest_cache/
+.cache/
+*.bak
+PROGRESSO_AGENTE.md

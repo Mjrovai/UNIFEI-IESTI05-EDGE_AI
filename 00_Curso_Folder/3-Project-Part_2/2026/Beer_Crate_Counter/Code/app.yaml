@@ -1,0 +1,7 @@
+name: Beer Crate Counter
+description: Contagem de garrafas em caixa 4x3 com YOLO-Pro Nano INT8, DHT22, matriz 8x13, LEDs de status e SLM local.
+ports:
+  - 5000
+bricks:
+  - arduino:video_object_detection:
+      model: ei-beer-crate-counter

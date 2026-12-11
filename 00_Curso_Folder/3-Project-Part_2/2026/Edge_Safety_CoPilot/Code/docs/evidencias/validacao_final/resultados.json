@@ -1,0 +1,210 @@
+{
+  "benchmark_count": 13,
+  "benchmark_expected": 13,
+  "benchmark_pass": 13,
+  "isolated": 13,
+  "fallbacks": 0,
+  "raw_decisions": 9,
+  "raw_tools": 9,
+  "guardrails": 4,
+  "latency_mean_s": 44.915,
+  "latency_range_s": [
+    43.477,
+    49.737
+  ],
+  "prefill_mean": 11.449,
+  "gen_mean": 4.467,
+  "monitor_count": 558,
+  "telemetry_count": 558,
+  "monitor_duration_s": 1124.95,
+  "monitor_start_utc": "2026-12-10T14:15:16.847969+00:00",
+  "monitor_end_utc": "2026-12-10T14:34:01.799313+00:00",
+  "echo_valid": 492,
+  "rpc_valid": 558,
+  "reactive_active": 558,
+  "busy_samples": 558,
+  "policy_matches": 534,
+  "states": {
+    "normal": {
+      "samples": 464,
+      "matches": 451,
+      "example": {
+        "utc": "2026-12-10T14:15:16.847969+00:00",
+        "telemetry": {
+          "gas_raw": 81,
+          "gas_index": 106,
+          "distance_cm": 59.8,
+          "echo_ok": true,
+          "led_state": "normal",
+          "buzzer_active": false,
+          "uptime_ms": 11138582,
+          "rpc_ok": true,
+          "rpc_error": null
+        },
+        "tags": {
+          "gas_status": "NORMAL",
+          "proximity_status": "SEGURA",
+          "combined_risk": false,
+          "warning_index": 300.0,
+          "critical_index": 600.0,
+          "danger_cm": 30.0,
+          "critical_cm": 15.0
+        },
+        "diag": {
+          "echo_err": "ok",
+          "echo_idle": 0,
+          "echo_pu": 0,
+          "pulse_us": 3485,
+          "n_ok": 70746,
+          "n_no_rise": 7165,
+          "n_stuck": 12703,
+          "a0_raw": 81,
+          "a0_mv": 261,
+          "a0_spread": 4,
+          "rpc_ok": true,
+          "rpc_error": null
+        },
+        "reactive_mode": true,
+        "manual_override_remaining_sec": 0.0,
+        "slm_busy": true,
+        "polls": 252,
+        "resources": {
+          "ram_used_mb": 1914.2,
+          "ram_total_mb": 3669.9,
+          "ram_pct": 52.2,
+          "cpu_load_1m": 3.89,
+          "soc_temp_c": 71.2
+        }
+      }
+    },
+    "warning": {
+      "samples": 18,
+      "matches": 15,
+      "example": {
+        "utc": "2026-12-10T14:17:48.193926+00:00",
+        "telemetry": {
+          "gas_raw": 84,
+          "gas_index": 110,
+          "distance_cm": 27.2,
+          "echo_ok": true,
+          "led_state": "warning",
+          "buzzer_active": false,
+          "uptime_ms": 11289994,
+          "rpc_ok": true,
+          "rpc_error": null
+        },
+        "tags": {
+          "gas_status": "NORMAL",
+          "proximity_status": "ZONA_DE_PERIGO",
+          "combined_risk": false,
+          "warning_index": 300.0,
+          "critical_index": 600.0,
+          "danger_cm": 30.0,
+          "critical_cm": 15.0
+        },
+        "diag": {
+          "echo_err": "ok",
+          "echo_idle": 0,
+          "echo_pu": 0,
+          "pulse_us": 1585,
+          "n_ok": 71960,
+          "n_no_rise": 7165,
+          "n_stuck": 12727,
+          "a0_raw": 84,
+          "a0_mv": 270,
+          "a0_spread": 3,
+          "rpc_ok": true,
+          "rpc_error": null
+        },
+        "reactive_mode": true,
+        "manual_override_remaining_sec": 0.0,
+        "slm_busy": true,
+        "polls": 766,
+        "resources": {
+          "ram_used_mb": 1947.5,
+          "ram_total_mb": 3669.9,
+          "ram_pct": 53.1,
+          "cpu_load_1m": 3.93,
+          "soc_temp_c": 74.3
+        }
+      }
+    },
+    "critical": {
+      "samples": 10,
+      "matches": 7,
+      "example": {
+        "utc": "2026-12-10T14:17:54.247167+00:00",
+        "telemetry": {
+          "gas_raw": 84,
+          "gas_index": 110,
+          "distance_cm": 10.6,
+          "echo_ok": true,
+          "led_state": "critical",
+          "buzzer_active": true,
+          "uptime_ms": 11295859,
+          "rpc_ok": true,
+          "rpc_error": null
+        },
+        "tags": {
+          "gas_status": "NORMAL",
+          "proximity_status": "CRITICA",
+          "combined_risk": false,
+          "warning_index": 300.0,
+          "critical_index": 600.0,
+          "danger_cm": 30.0,
+          "critical_cm": 15.0
+        },
+        "diag": {
+          "echo_err": "ok",
+          "echo_idle": 0,
+          "echo_pu": 0,
+          "pulse_us": 566,
+          "n_ok": 72007,
+          "n_no_rise": 7165,
+          "n_stuck": 12729,
+          "a0_raw": 84,
+          "a0_mv": 270,
+          "a0_spread": 6,
+          "rpc_ok": true,
+          "rpc_error": null
+        },
+        "reactive_mode": true,
+        "manual_override_remaining_sec": 0.0,
+        "slm_busy": true,
+        "polls": 786,
+        "resources": {
+          "ram_used_mb": 1947.5,
+          "ram_total_mb": 3669.9,
+          "ram_pct": 53.1,
+          "cpu_load_1m": 4.17,
+          "soc_temp_c": 75.6
+        }
+      }
+    }
+  },
+  "rss_mib_mean": 781.798,
+  "rss_mib_range": [
+    538.191,
+    1042.551
+  ],
+  "ram_range_mb": [
+    1855.8,
+    1967.7
+  ],
+  "temp_range_c": [
+    70.9,
+    78.1
+  ],
+  "cpu_load_range": [
+    3.62,
+    4.42
+  ],
+  "api_blocks": 3,
+  "api_count": 3,
+  "fallback_http_pass": true,
+  "extra_count": 3,
+  "extra_pass": 3,
+  "live_query_count": 1,
+  "physical_validation": "Equipe confirmou conclusão da validação física em 10/12/2026. As amostras registram o estado reportado pelo MCU, não uma medição independente de luz, som ou tempo de reação.",
+  "complete": true
+}

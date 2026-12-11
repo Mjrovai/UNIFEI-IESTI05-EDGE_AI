@@ -1,0 +1,341 @@
+============================================================
+SMART GROW AI - EXPERIMENTAL BENCHMARK
+18 controlled scenarios
+============================================================
+
+------------------------------------------------------------
+TEST 1/18 | Lettuce
+Scenario: Normal
+T=22.5 C | H=65.0% | L=50%
+AI processing...
+Expected: L=False V=False
+Original: L=False V=False
+Validated: L=False V=False
+Original AI: CORRECT
+Final decision: CORRECT
+Latency: 24.53 s
+RAG: 0.087 s
+Generation: 5.67 tokens/s
+RAM: 63.6%
+CPU: 98.1%
+CPU temperature: 60.3 C
+
+------------------------------------------------------------
+TEST 2/18 | Lettuce
+Scenario: Low light
+T=22.5 C | H=65.0% | L=25%
+AI processing...
+Expected: L=True V=False
+Original: L=False V=False
+Validated: L=True V=False
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 17.27 s
+RAG: 0.084 s
+Generation: 5.68 tokens/s
+RAM: 64.7%
+CPU: 98.1%
+CPU temperature: 60.9 C
+
+------------------------------------------------------------
+TEST 3/18 | Lettuce
+Scenario: High temperature
+T=32 C | H=65.0% | L=50%
+AI processing...
+Expected: L=False V=True
+Original: L=False V=True
+Validated: L=False V=True
+Original AI: CORRECT
+Final decision: CORRECT
+Latency: 16.62 s
+RAG: 0.079 s
+Generation: 5.70 tokens/s
+RAM: 65.4%
+CPU: 97.9%
+CPU temperature: 61.2 C
+
+------------------------------------------------------------
+TEST 4/18 | Lettuce
+Scenario: High temperature and low light
+T=32 C | H=65.0% | L=25%
+AI processing...
+Expected: L=True V=True
+Original: L=False V=True
+Validated: L=True V=True
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 17.93 s
+RAG: 0.08 s
+Generation: 5.70 tokens/s
+RAM: 66.2%
+CPU: 98.2%
+CPU temperature: 61.2 C
+
+------------------------------------------------------------
+TEST 5/18 | Lettuce
+Scenario: High humidity
+T=22.5 C | H=90% | L=50%
+AI processing...
+Expected: L=False V=False
+Original: L=False V=False
+Validated: L=False V=False
+Original AI: CORRECT
+Final decision: CORRECT
+Latency: 21.65 s
+RAG: 0.08 s
+Generation: 5.69 tokens/s
+RAM: 66.9%
+CPU: 98.2%
+CPU temperature: 62.1 C
+
+------------------------------------------------------------
+TEST 6/18 | Lettuce
+Scenario: Low temperature
+T=13 C | H=65.0% | L=50%
+AI processing...
+Expected: L=False V=False
+Original: L=True V=True
+Validated: L=False V=False
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 25.87 s
+RAG: 0.081 s
+Generation: 5.67 tokens/s
+RAM: 67.7%
+CPU: 98.2%
+CPU temperature: 63.4 C
+
+------------------------------------------------------------
+TEST 7/18 | Tomato
+Scenario: Normal
+T=26.0 C | H=65.0% | L=70%
+AI processing...
+Expected: L=False V=False
+Original: L=True V=True
+Validated: L=False V=False
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 13.33 s
+RAG: 0.073 s
+Generation: 5.69 tokens/s
+RAM: 67.8%
+CPU: 97.6%
+CPU temperature: 63.1 C
+
+------------------------------------------------------------
+TEST 8/18 | Tomato
+Scenario: Low light
+T=26.0 C | H=65.0% | L=45%
+AI processing...
+Expected: L=True V=False
+Original: L=True V=False
+Validated: L=True V=False
+Original AI: CORRECT
+Final decision: CORRECT
+Latency: 12.23 s
+RAG: 0.076 s
+Generation: 5.68 tokens/s
+RAM: 67.8%
+CPU: 97.7%
+CPU temperature: 63.1 C
+
+------------------------------------------------------------
+TEST 9/18 | Tomato
+Scenario: High temperature
+T=37 C | H=65.0% | L=70%
+AI processing...
+Expected: L=False V=True
+Original: L=False V=True
+Validated: L=False V=True
+Original AI: CORRECT
+Final decision: CORRECT
+Latency: 23.14 s
+RAG: 0.071 s
+Generation: 5.67 tokens/s
+RAM: 69.1%
+CPU: 98.0%
+CPU temperature: 63.7 C
+
+------------------------------------------------------------
+TEST 10/18 | Tomato
+Scenario: High temperature and low light
+T=37 C | H=65.0% | L=45%
+AI processing...
+Expected: L=True V=True
+Original: L=False V=True
+Validated: L=True V=True
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 15.22 s
+RAG: 0.075 s
+Generation: 5.74 tokens/s
+RAM: 71.0%
+CPU: 98.0%
+CPU temperature: 63.1 C
+
+------------------------------------------------------------
+TEST 11/18 | Tomato
+Scenario: High humidity
+T=26.0 C | H=90% | L=70%
+AI processing...
+Expected: L=False V=False
+Original: L=True V=True
+Validated: L=False V=False
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 23.64 s
+RAG: 0.08 s
+Generation: 5.66 tokens/s
+RAM: 71.4%
+CPU: 98.1%
+CPU temperature: 63.7 C
+
+------------------------------------------------------------
+TEST 12/18 | Tomato
+Scenario: Low temperature
+T=15 C | H=65.0% | L=70%
+AI processing...
+Expected: L=False V=False
+Original: L=True V=False
+Validated: L=False V=False
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 20.31 s
+RAG: 0.077 s
+Generation: 5.69 tokens/s
+RAM: 72.7%
+CPU: 98.1%
+CPU temperature: 63.4 C
+
+------------------------------------------------------------
+TEST 13/18 | Sunflower
+Scenario: Normal
+T=25.0 C | H=57.5% | L=95%
+AI processing...
+Expected: L=False V=False
+Original: L=True V=True
+Validated: L=False V=False
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 18.17 s
+RAG: 0.084 s
+Generation: 5.66 tokens/s
+RAM: 73.9%
+CPU: 98.0%
+CPU temperature: 62.8 C
+
+------------------------------------------------------------
+TEST 14/18 | Sunflower
+Scenario: Low light
+T=25.0 C | H=57.5% | L=70%
+AI processing...
+Expected: L=True V=False
+Original: L=True V=True
+Validated: L=True V=False
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 16.1 s
+RAG: 0.076 s
+Generation: 5.64 tokens/s
+RAM: 74.5%
+CPU: 97.8%
+CPU temperature: 63.1 C
+
+------------------------------------------------------------
+TEST 15/18 | Sunflower
+Scenario: High temperature
+T=34 C | H=57.5% | L=95%
+AI processing...
+Expected: L=False V=True
+Original: L=True V=True
+Validated: L=False V=True
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 17.84 s
+RAG: 0.077 s
+Generation: 5.68 tokens/s
+RAM: 75.3%
+CPU: 97.8%
+CPU temperature: 63.1 C
+
+------------------------------------------------------------
+TEST 16/18 | Sunflower
+Scenario: High temperature and low light
+T=34 C | H=57.5% | L=70%
+AI processing...
+Expected: L=True V=True
+Original: L=False V=False
+Validated: L=True V=True
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 20.25 s
+RAG: 0.082 s
+Generation: 5.67 tokens/s
+RAM: 76.7%
+CPU: 97.8%
+CPU temperature: 62.5 C
+
+------------------------------------------------------------
+TEST 17/18 | Sunflower
+Scenario: High humidity
+T=25.0 C | H=85% | L=95%
+AI processing...
+Expected: L=False V=False
+Original: L=True V=True
+Validated: L=False V=False
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 16.44 s
+RAG: 0.089 s
+Generation: 5.52 tokens/s
+RAM: 77.4%
+CPU: 97.8%
+CPU temperature: 62.5 C
+
+------------------------------------------------------------
+TEST 18/18 | Sunflower
+Scenario: Low temperature
+T=16 C | H=57.5% | L=95%
+AI processing...
+Expected: L=False V=False
+Original: L=True V=False
+Validated: L=False V=False
+Original AI: WRONG
+Final decision: CORRECT
+Latency: 17.91 s
+RAG: 0.086 s
+Generation: 5.68 tokens/s
+RAM: 78.4%
+CPU: 96.6%
+CPU temperature: 62.8 C
+
+============================================================
+FINAL BENCHMARK RESULTS
+============================================================
+Total tests: 18
+Successful tests: 18
+Failed tests: 0
+Original AI accuracy: 5/18 (27.78%)
+Validated accuracy: 18/18 (100.00%)
+Corrected decisions: 13/18 (72.22%)
+Validated success over all tests: 18/18 (100.00%)
+
+PERFORMANCE
+Average latency: 18.803 s
+Minimum latency: 12.230 s
+Maximum latency: 25.870 s
+Average RAG time: 0.080 s
+Average prompt speed: 10.735 tokens/s
+Average generation speed: 5.672 tokens/s
+Average RAM usage: 2590.389 MiB
+Average CPU usage: 97.889 %
+Average CPU temperature: 62.556 C
+Maximum sampled CPU temperature: 63.7 C
+
+RESULTS BY PLANT
+Lettuce: AI accuracy 3/6 | Average latency 20.64 s
+Tomato: AI accuracy 2/6 | Average latency 17.98 s
+Sunflower: AI accuracy 0/6 | Average latency 17.79 s
+
+CSV saved: /home/arduino/ArduinoApps/smart-grow-ai/python/benchmark_20261208_214508.csv
+============================================================
