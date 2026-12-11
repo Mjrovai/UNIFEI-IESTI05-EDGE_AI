@@ -65,7 +65,7 @@ depende do MPU: se ficar 30 s sem comando, ele mesmo aplica os limiares locais.
 O projeto tem um núcleo pequeno — sensores → VPD → decisão validada → fallback — e extensões
 construídas depois que o núcleo estava testado (RAG, function calling, dashboard, visão opcional).
 A separação, com as linhas de cada módulo e o que foi deliberadamente deixado de fora, está em
-[docs/ESCOPO.md](docs/ESCOPO.md). Para o perfil mínimo basta `rag.enabled: false` no `config.yaml`:
+[docs/ESCOPO.md](Code/docs/ESCOPO.md). Para o perfil mínimo basta `rag.enabled: false` no `config.yaml`:
 o laço de controle não depende disso.
 
 ### Perfis de execução

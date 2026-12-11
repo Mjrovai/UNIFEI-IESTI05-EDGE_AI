@@ -79,9 +79,9 @@ were split 70 / 15 / 15, stratified by grade.
 
 | | Duplicates, same grade | Duplicates, different grades |
 |---|---|---|
-| | <img src="/evidence/dataset/duplicate_pairs.png" width="320"> | <img src="/evidence/dataset/conflicting_pairs.png" width="320"> |
+| | <img src="Code/evidence/dataset/duplicate_pairs.png" width="320"> | <img src="Code/evidence/dataset/conflicting_pairs.png" width="320"> |
 
-<img src="/evidence/dataset/class_distribution.png" width="640">
+<img src="Code/evidence/dataset/class_distribution.png" width="640">
 
 ## Results (held-out test set)
 
@@ -102,12 +102,12 @@ TFLite variants deployed on the Pi (384 px, chosen on validation, evaluated once
 | MobileNetV2 | full INT8 | 2.7 MB | 0.866 | 0.803 | 0.971 | 0.837 | 0.944 |
 | ResNet-50 | dynamic range | 23.9 MB | 0.897 | 0.818 | 0.978 | 0.951 | 0.912 |
 
-<img src="/evidence/quantization/qwk_per_variant.png" width="720">
+<img src="Code/evidence/quantization/qwk_per_variant.png" width="720">
 
 The ROC curves show the INT8 effect: the curve barely moves, but the operating point fitted on the
 float model slides down to lower sensitivity.
 
-<img src="/evidence/quantization/roc_referable_quantized.png" width="720">
+<img src="Code/evidence/quantization/roc_referable_quantized.png" width="720">
 
 Full ResNet-50 INT8 dropped validation QWK from 0.88 to 0.71; dynamic-range quantization (weights
 only) was lossless, which places the problem in the activations.
@@ -129,13 +129,13 @@ more than 20 FPS.
 ¹ Model RAM is the change in process RSS when the interpreter is loaded; for INT8 it came out
 negative (memory released during the load), so it is not a valid measurement.
 
-Full numbers: [`results/benchmark_results.csv`](results/benchmark_results.csv).
+Full numbers: [`results/benchmark_results.csv`](Code/results/benchmark_results.csv).
 
 Live app on the Pi, re-capturing fundus photographs shown on a monitor:
 
 | Grade 4 sample | Grade 2 sample (low-confidence warning) |
 |---|---|
-| <img src="/evidence/raspi_test/test1.png" width="420"> | <img src="/evidence/raspi_test/test2.png" width="420"> |
+| <img src="Code/evidence/raspi_test/test1.png" width="420"> | <img src="Code/evidence/raspi_test/test2.png" width="420"> |
 
 ## Hardware
 
@@ -170,7 +170,7 @@ python app.py                        # http://<pi-ip>:5000
 | `python app.py --benchmark --runs 5` | latency, FPS, CPU, RAM and temperature for every model |
 
 The app reports a clear message instead of a grade when no retina is found or the image is too dark,
-and flags low-confidence predictions. Details and API routes: [`app/README.md`](app/README.md).
+and flags low-confidence predictions. Details and API routes: [`app/README.md`](Code/app/README.md).
 
 ## Repository
 
@@ -194,7 +194,7 @@ Models (`.tflite`) and APTOS images are kept out of Git; the deploy package is g
 
 ## License
 
-Code released under the [MIT License](LICENSE). The APTOS 2019 images are not part of this
+Code released under the [MIT License](Code/LICENSE). The APTOS 2019 images are not part of this
 repository and remain subject to the [Kaggle competition rules](https://www.kaggle.com/competitions/aptos2019-blindness-detection/rules).
 
 ## Author

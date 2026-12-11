@@ -19,7 +19,7 @@ Projeto final de IESTI05 — MACHINE LEARNING SYSTEMS ENGENEERING, UNIFEI.
 
 Monitoramento e sinalização embarcados na Arduino UNO Q, com MCU STM32U585/Zephyr, aplicação Python no MPU Linux e inferência local Qwen3.5-0.8B Q4_K_M. O protótipo usa MQ-2, HC-SR04, LEDs e buzzer. A política determinística controla os atuadores; o SLM gera pareceres consultivos.
 
-[Repositório GitHub](https://github.com/guilherm-gama/IESTI05-PJFINAL) · [Especificações técnicas](docs/TECHNICAL_SPECIFICATIONS.md) · [Relatório](docs/RELATORIO_FINAL_GRUPO_GUILHERME.md) · [Esquema elétrico](docs/esquema_eletrico.svg) · [Evidências dos ensaios](docs/evidencias/validacao_final/)
+[Repositório GitHub](https://github.com/guilherm-gama/IESTI05-PJFINAL) · [Especificações técnicas](Code/docs/TECHNICAL_SPECIFICATIONS.md) · [Relatório](Code/docs/RELATORIO_FINAL_GRUPO_GUILHERME.md) · [Esquema elétrico](Code/docs/esquema_eletrico.svg) · [Evidências dos ensaios](Code/docs/evidencias/validacao_final/)
 
 ## Hardware
 

@@ -48,10 +48,10 @@ com o controle físico executado na MCU pelo `Arduino_RouterBridge`.
   - `POST /v1/chat/completions` com suporte a saída JSON Schema.
   - `POST /v1/embeddings` para embeddings (opcional; há fallback local).
 - Python 3 e as dependências listadas em
-  [`python/requirements.txt`](./python/requirements.txt).
+  [`python/requirements.txt`](Code/python/requirements.txt).
 
 O App Lab expõe a interface na porta **8080**, declarada em
-[`app.yaml`](./app.yaml).
+[`app.yaml`](Code/app.yaml).
 
 ## Instalação e execução
 
@@ -59,7 +59,7 @@ O App Lab expõe a interface na porta **8080**, declarada em
    rede usada pela UNO Q.
 2. Abra este projeto no Arduino App Lab e execute o app na placa. O App Lab
    executa `python/main.py` na MPU e carrega
-   [`sketch/sketch.ino`](./sketch/sketch.ino) na MCU.
+   [`sketch/sketch.ino`](Code/sketch/sketch.ino) na MCU.
 3. Abra `http://<IP-da-UNO-Q>:8080` em um dispositivo conectado à mesma rede.
 
 O backend usa estas variáveis de ambiente:
@@ -122,7 +122,7 @@ use 3,3 V e mantenha o GND do potenciômetro conectado ao GND da placa.
 
 ## RAG e temas
 
-Os arquivos de tema ficam em [`python/temas/`](./python/temas/). Adicione
+Os arquivos de tema ficam em [`python/temas/`](Code/python/temas/). Adicione
 arquivos de texto UTF-8 com extensão `.txt`; a interface permite recarregar e
 enviar temas. O backend divide o texto em chunks de aproximadamente 400
 caracteres, com sobreposição de 80 caracteres, e usa trechos recuperados como
@@ -146,8 +146,8 @@ servidor de chat esteja acessível.
 
 ## Arquivos principais
 
-- [`app.yaml`](./app.yaml): manifesto do app e porta web.
-- [`python/main.py`](./python/main.py): backend Flask, RAG, API e interface.
-- [`sketch/sketch.ino`](./sketch/sketch.ino): leitura de entradas e controle de
+- [`app.yaml`](Code/app.yaml): manifesto do app e porta web.
+- [`python/main.py`](Code/python/main.py): backend Flask, RAG, API e interface.
+- [`sketch/sketch.ino`](Code/sketch/sketch.ino): leitura de entradas e controle de
   LEDs/matriz na MCU.
-- [`sketch/sketch.yaml`](./sketch/sketch.yaml): perfil Arduino Zephyr.
+- [`sketch/sketch.yaml`](Code/sketch/sketch.yaml): perfil Arduino Zephyr.
