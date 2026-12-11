@@ -10,7 +10,6 @@
 - Materials will be uploaded to this repo every week.
   - Slides, Notebooks, Code, and Docs in English 
   - Videos in Portuguese
-- YouTube playlists: [Classes 2025.2](https://www.youtube.com/playlist?list=PLwmX8w17ZuqZ1CFHsXch_rK2Vv8ZP-3kI) · [Project 1, 2025](https://www.youtube.com/playlist?list=PLwmX8w17ZuqYgS3E3NYakbwGVFoin4uMQ) · [Final Projects 2026.2](https://www.youtube.com/playlist?list=PLSd8SwFmmilk)
 
 ### Optional pre-course activities:
 <h3>Suggested Review</h3>
