@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+*.checkpoint
+src/runs/
+logs/
+__pycache__/

@@ -1,0 +1,19 @@
+# modelos e dados: grandes ou com restrição de redistribuição (APTOS)
+app/models/
+app/samples/
+*.tflite
+*.keras
+*.zip
+data/
+
+# ambiente Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# gerado no Pi (o CSV final vai para results/)
+app/benchmark_results.*

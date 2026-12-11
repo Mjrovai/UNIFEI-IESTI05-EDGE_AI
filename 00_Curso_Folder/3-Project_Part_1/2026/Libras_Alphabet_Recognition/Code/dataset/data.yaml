@@ -1,0 +1,33 @@
+names:
+- A
+- B
+- C
+- D
+- E
+- F
+- G
+- I
+- K
+- L
+- M
+- N
+- O
+- P
+- Q
+- R
+- S
+- T
+- U
+- V
+- W
+- Y
+nc: 22
+roboflow:
+  license: Private
+  project: libras-unificado
+  url: https://app.roboflow.com/mel-cabral-fiore-brito/libras-unificado/1
+  version: 1
+  workspace: mel-cabral-fiore-brito
+test: ../test/images
+train: ../train/images
+val: ../valid/images
